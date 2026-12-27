@@ -1,640 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanvir Ahamed</title>
+<link rel="canonical" href="https://tanvirahamed.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F5132'/%3E%3Cpath d='M7 8h18v5h-6.2v12h-5.6V13H7z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanvirahamed.com/">
+<meta property="og:title" content="Tanvir Ahamed">
+<meta property="og:description" content="Social entrepreneur and communication strategist in Dhaka, Bangladesh.">
+<meta property="og:image" content="https://tanvirahamed.com/hero.webp">
+<meta name="description" content="Tanvir Ahamed is a social entrepreneur and communication strategist in Dhaka, Bangladesh, and co-founder of HopeDrop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..125,400..800&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<style>
+/* Anek is drawn as one family for Bangla and Latin, so both languages share a voice. Green leads; photographs bring every other colour. */
+:root{color-scheme:light;--g:#0f5132;--ink:#1a1a1a;--soft:#5b6063;--line:#d5d9d7;--pad:max(4vw,20px);--gap:clamp(84px,10vw,168px)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Anek Latin","Anek Bangla",system-ui,sans-serif;overflow-x:clip}
+:lang(bn){font-family:"Anek Bangla","Anek Latin",system-ui,sans-serif;line-height:1.65}
+p,h1,h2,h3,figure,ul,ol,fieldset,blockquote{margin:0;padding:0;border:0}ul,ol{list-style:none}img{display:block;width:100%;height:auto}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-weight:700;line-height:1;letter-spacing:-.02em;text-wrap:balance}:lang(bn) :is(h1,h2,h3){letter-spacing:0;line-height:1.22}
+h2{font-size:clamp(38px,5vw,76px)}h3{font-size:clamp(26px,2.6vw,40px);line-height:1.06}
+figcaption{font-size:15px;line-height:1.4;color:var(--soft);margin-top:10px}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}h1:focus{outline:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:6px 26px 2px;background:var(--g);color:#fff;font-weight:600;text-decoration:none;border:0;cursor:pointer}.btn:hover{background:var(--ink)}:lang(bn) .btn{padding-block:4px}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--g);text-underline-offset:6px;text-decoration-thickness:2px}.go:hover{color:var(--ink)}
+.sec{padding:var(--gap) var(--pad) 0}.mid{max-width:34em}
+[hidden]{display:none!important}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;gap:8px 26px;padding:8px var(--pad)}
+.bar a{text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}.bar nav{display:flex;gap:4px 26px;margin-left:auto}.bar nav a:hover,.bar nav a[aria-current]{color:var(--g);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.big .me{visibility:hidden}.me{font-weight:700!important;font-size:21px;color:var(--g)}.lang,.burger{background:none;border:1px solid var(--line);min-height:44px;padding:4px 14px;cursor:pointer;font-weight:500}.lang:hover,.burger:hover{border-color:var(--g);color:var(--g)}.burger{display:none}
+@media(max-width:900px){.bar{gap:8px}.me{margin-right:auto}.burger{display:block}.bar nav{display:none;order:9;flex-basis:100%;flex-direction:column;margin:0;padding-bottom:12px}.bar.open{flex-wrap:wrap}.bar.open nav{display:flex}.bar nav a{font-size:24px;border-top:1px solid var(--line);min-height:54px}}
+</style>
+</head>
+<body>
+<header class="bar" id="bar"><a class="me" href="#home" data-bn="তানভীর আহমেদ">Tanvir Ahamed</a>
+<nav id="nav" aria-label="Main"><a href="#about" data-bn="আমার গল্প">About</a><a href="#work" data-bn="কাজ">Work</a><a href="#services" data-bn="সেবা">Services</a><a href="#writing" data-bn="লেখা ও ভিডিও">Writing</a><a href="#tools" data-bn="টুল">Tools</a><a href="#community" data-bn="কমিউনিটি">Community</a></nav>
+<button class="lang" id="lang" type="button" lang="bn">বাংলা</button><button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-bn="মেনু">Menu</button></header>
+
+<main>
+<!-- HOME -->
+<section data-view="home">
+<style>
+.nm{font-size:15.2vw;line-height:.86;letter-spacing:-.045em;color:var(--g);white-space:nowrap;padding:.06em var(--pad) 0;margin-left:-.04em}:lang(bn) .nm{font-size:12.6vw;line-height:1.16;letter-spacing:-.01em;padding-top:.13em}
+.role{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;padding:0 var(--pad) 14px;font-size:clamp(19px,1.75vw,27px);font-weight:500;line-height:1.25}
+.show{position:relative;height:clamp(380px,calc(100svh - 16.4vw - 186px),760px);background:#23302a;overflow:hidden}
+.show figure{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}.show figure.on{opacity:1;visibility:visible}.show img{height:100%;object-fit:cover}
+.show figcaption{position:absolute;left:0;bottom:0;margin:0;background:#fff;color:var(--ink);padding:22px 28px 6px var(--pad);width:min(100%,600px)}
+.show figcaption b{display:block;font-size:clamp(25px,2.7vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.02em;text-wrap:balance}:lang(bn) .show figcaption b{letter-spacing:0;line-height:1.28}
+.credit{position:absolute;right:14px;bottom:10px;color:#fff;font-size:14px;margin:0;text-shadow:0 0 6px #000}
+.tabs{display:flex;gap:4px;padding:0 var(--pad);align-items:stretch}.tabs [role=group]{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);flex:1;gap:4px}
+.tabs button{background:none;border:0;border-top:5px solid var(--line);min-height:52px;padding:9px 4px 4px 0;text-align:left;cursor:pointer;font-weight:500;line-height:1.2;color:var(--soft)}.tabs button:hover{color:var(--g);border-color:#8fb3a2}.tabs [aria-pressed=true]{border-color:var(--g);color:var(--g);font-weight:700}#hold{flex:0 0 5.4em;border-color:transparent;text-align:right;padding-right:0}
+@media(max-width:700px){.nm{font-size:14.7vw}.show{height:auto;aspect-ratio:4/5;max-height:66svh;width:100%}.show figcaption{padding:16px 18px 2px var(--pad);width:92%}.credit{top:8px;bottom:auto}.tabs button{font-size:13px;letter-spacing:-.01em;padding-right:0}#hold{flex-basis:3.7em}}
+</style>
+<h1 class="nm" tabindex="-1" data-bn="তানভীর আহমেদ">Tanvir Ahamed</h1>
+<div class="role"><p data-bn="সামাজিক উদ্যোক্তা ও কমিউনিকেশন স্ট্র্যাটেজিস্ট">Social entrepreneur and communication strategist</p><a class="go" href="#services-write" data-bn="আমাকে আমন্ত্রণ জানান">Invite me to your event</a></div>
+<div class="show" id="show" role="region" aria-label="Slideshow">
+  <figure class="on"><img src="hero.webp" style="object-position:50% 17%" alt="Tanvir smiling in a dark green T-shirt in front of a red brick wall"><p class="credit" data-bn="ছবি: নওসাদ আল সাইম">Photo: Nowshad Al Saim</p><figcaption><b data-bn="আগে নিজে করি, তারপর অভিজ্ঞতা জানাই।">I do the work first. Then I share what I learned.</b><a class="go" href="#about" data-bn="আমার গল্প পড়ুন">Read my story</a></figcaption></figure>
+  <figure><img src="field.webp" style="object-position:40% 80%" alt="Tanvir crouching at a public tap to collect water in a metal pitcher"><figcaption><b data-bn="উপকূলের মানুষের জন্য নিরাপদ পানির ব্যবস্থা গড়ি।">I build clean water systems for coastal families.</b><a class="go" href="#work-hopedrop" data-bn="হোপড্রপ দেখুন">See HopeDrop</a></figcaption></figure>
+  <figure><img src="class.webp" style="object-position:50% 45%" alt="Tanvir speaking to a room of women, an Uddomita banner on the wall behind him"><figcaption><b data-bn="উদ্যমিতায় নারীরা ব্লক প্রিন্টের কাজ শিখে আয় করেন।">At Uddomita, women learn block printing and earn from it.</b><a class="go" href="#work-uddomita" data-bn="উদ্যমিতা দেখুন">See Uddomita</a></figcaption></figure>
+  <figure><img src="hunt.webp" style="object-position:50% 20%" alt="Tanvir on stage at Solution Hunt 2.0, arms open, holding a microphone"><figcaption><b data-bn="তরুণেরা যেন সমস্যার সমাধান করেন, সেই মঞ্চ তৈরি করি।">I build stages where young people solve real problems.</b><a class="go" href="#work-solutionhunt" data-bn="সলিউশন হান্ট দেখুন">See Solution Hunt</a></figcaption></figure>
+  <figure><img src="circle.webp" style="object-position:50% 62%" alt="Dozens of young volunteers sitting in a circle under a tree"><figcaption><b data-bn="২০২০ থেকে তরুণদের সঙ্গে আছি।">I have worked beside young people since 2020.</b><a class="go" href="#work-vbd" data-bn="স্বেচ্ছাসেবার কাজ দেখুন">See the volunteer work</a></figcaption></figure>
+  <figure><img src="camp.webp" style="object-position:50% 82%" alt="Tanvir waving between two blue tents below a rocky hill"><figcaption><b data-bn="ঘুরি, দেখি, ছবি তুলি।">I travel, I look, and I take photographs.</b><a class="go" href="#about-travel" data-bn="ভ্রমণের ছবি দেখুন">See the photographs</a></figcaption></figure>
+</div>
+<div class="tabs"><div role="group" aria-label="Choose a photo" id="tabs"><button type="button" data-bn="আমি">Me</button><button type="button" data-bn="পানি">Water</button><button type="button" data-bn="নারী">Women</button><button type="button" data-bn="সমাধান">Ideas</button><button type="button" data-bn="তরুণ">Youth</button><button type="button" data-bn="ভ্রমণ">Travel</button></div><button type="button" id="hold"></button></div>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',Arial,sans-serif;background:#F5F5F0;color:#111}
-.site{max-width:860px;margin:0 auto;background:#fff}
-
-/* NAV */
-.nav{background:#0A2540;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
-.nav-logo{color:#fff;font-size:15px;font-weight:700;letter-spacing:.04em}
-.nav-links{display:flex;gap:20px;align-items:center}
-.nav-links a{color:rgba(255,255,255,.75);font-size:13px;text-decoration:none;cursor:pointer}
-.nav-links a:hover{color:#fff}
-.nav-cta{background:#0D7A5F;color:#fff!important;padding:7px 16px;border-radius:6px;font-size:13px;font-weight:600}
-
-/* HERO */
-.hero{background:#0A2540;padding:64px 32px;display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center}
-.hero-name{color:rgba(255,255,255,.45);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
-.hero-headline{color:#fff;font-size:28px;font-weight:700;line-height:1.35;margin-bottom:16px}
-.hero-sub{color:rgba(255,255,255,.6);font-size:14px;margin-bottom:28px}
-.force-pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
-.pill{padding:5px 12px;border-radius:20px;font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.9)}
-.pill-p{background:rgba(74,58,140,.4);border-color:rgba(74,58,140,.6)}
-.pill-t{background:rgba(13,122,95,.4);border-color:rgba(13,122,95,.6)}
-.pill-o{background:rgba(192,90,26,.4);border-color:rgba(192,90,26,.6)}
-.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn-primary{background:#0D7A5F;color:#fff;padding:10px 20px;border-radius:7px;font-size:13px;font-weight:600;border:none;cursor:pointer}
-.btn-wa{background:#25D366;color:#fff;padding:10px 20px;border-radius:7px;font-size:13px;font-weight:600;border:none;cursor:pointer}
-.hero{
-background:#0A2540;
-padding:64px 32px;
-display:grid;
-grid-template-columns:1fr 320px;
-gap:40px;
-align-items:center;
-}
-
-.hero-photo{
-width:320px;
-height:420px;
-overflow:hidden;
-border-radius:12px;
-border:1px solid rgba(255,255,255,.15);
-}
-
-.hero-photo img{
-width:100%;
-height:100%;
-object-fit:cover;
-display:block;
-}
-
-/* LOGO STRIP */
-.logo-strip{background:#0A2540;border-top:1px solid rgba(255,255,255,.08);padding:16px 32px;display:flex;gap:24px;align-items:center;overflow-x:auto}
-.logo-strip span{color:rgba(255,255,255,.35);font-size:11px;font-weight:600;letter-spacing:.06em;white-space:nowrap}
-.logo-strip span:first-child{color:rgba(255,255,255,.25);font-size:10px;margin-right:4px}
-
-/* STATS */
-.stats{background:#F5F5F0;padding:40px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.stat{background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;text-align:center}
-.stat-num{font-size:26px;font-weight:700;color:#0A2540;margin-bottom:4px}
-.stat-label{font-size:12px;color:#777}
-
-/* SECTIONS */
-.section{padding:56px 32px}
-.section-alt{background:#F5F5F0}
-.section-dark{background:#0A2540}
-.section-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-.label-p{color:#4A3A8C}
-.label-t{color:#0D7A5F}
-.label-o{color:#C05A1A}
-.label-n{color:#666}
-.section-heading{font-size:26px;font-weight:700;color:#0A2540;margin-bottom:10px;line-height:1.3}
-.section-heading-light{font-size:26px;font-weight:700;color:#fff;margin-bottom:10px;line-height:1.3}
-.section-sub{font-size:15px;color:#555;line-height:1.65;margin-bottom:28px;max-width:600px}
-.section-sub-light{font-size:15px;color:rgba(255,255,255,.65);line-height:1.65;margin-bottom:28px}
-
-/* 3 FORCE CARDS */
-.force-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.force-card{border-radius:10px;padding:20px;border:0.5px solid transparent}
-.force-card-p{background:#EEEDFB;border-color:#C4BEF0}
-.force-card-t{background:#EBF5F0;border-color:#9FD9C5}
-.force-card-o{background:#FDF1E8;border-color:#EAB98A}
-.force-icon{font-size:22px;margin-bottom:10px}
-.force-title{font-size:14px;font-weight:700;margin-bottom:6px;color:#0A2540}
-.force-desc{font-size:12px;color:#666;line-height:1.6;margin-bottom:10px}
-.force-stats{font-size:11px;font-weight:600;color:#888;border-top:1px solid rgba(0,0,0,.08);padding-top:8px;margin-top:4px}
-
-/* VENTURE CARDS */
-.venture-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.venture-card{background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:18px;cursor:pointer;transition:border-color .2s}
-.venture-card:hover{border-color:#0D7A5F}
-.v-tag{display:inline-block;font-size:10px;font-weight:700;padding:3px 8px;border-radius:10px;margin-bottom:10px;letter-spacing:.04em}
-.v-tag-p{background:#EEEDFB;color:#4A3A8C}
-.v-tag-t{background:#EBF5F0;color:#0D7A5F}
-.v-tag-o{background:#FDF1E8;color:#C05A1A}
-.v-tag-m{background:#F0F0FB;color:#3A3A7A}
-.v-name{font-size:14px;font-weight:700;color:#0A2540;margin-bottom:4px}
-.v-result{font-size:11px;font-weight:600;color:#0D7A5F;margin-bottom:8px}
-.v-desc{font-size:12px;color:#666;line-height:1.5;margin-bottom:10px}
-.v-link{font-size:12px;color:#0D7A5F;font-weight:600}
-
-/* QUOTE BLOCK */
-.quote-block{background:#0A2540;padding:48px 32px}
-.quote-bar{width:40px;height:3px;background:#0D7A5F;border-radius:2px;margin-bottom:20px}
-.quote-text{font-size:20px;color:#fff;line-height:1.65;font-style:italic;max-width:580px;margin-bottom:24px}
-.quote-attr{font-size:13px;color:rgba(255,255,255,.45)}
-.quote-btn{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff;padding:10px 20px;border-radius:7px;font-size:13px;cursor:pointer;margin-top:8px}
-
-/* STUDIO CTA */
-.studio-cta{background:#FDF1E8;padding:48px 32px;border-left:4px solid #C05A1A}
-.studio-stages{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
-.stage{background:#fff;border:0.5px solid #EAB98A;border-radius:8px;padding:14px}
-.stage-num{font-size:10px;font-weight:700;color:#C05A1A;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
-.stage-title{font-size:13px;font-weight:700;color:#0A2540;margin-bottom:4px}
-.stage-desc{font-size:11px;color:#777;line-height:1.5}
-.studio-btn{background:#C05A1A;color:#fff;padding:11px 24px;border-radius:7px;font-size:14px;font-weight:600;border:none;cursor:pointer}
-
-/* BLOG PREVIEW */
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.blog-card{background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;overflow:hidden}
-.blog-force-bar{height:3px}
-.bar-p{background:#4A3A8C}
-.bar-t{background:#0D7A5F}
-.bar-o{background:#C05A1A}
-.blog-body{padding:14px}
-.blog-tag{font-size:10px;font-weight:700;color:#888;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
-.blog-title{font-size:13px;font-weight:700;color:#0A2540;line-height:1.4;margin-bottom:6px}
-.blog-meta{font-size:11px;color:#aaa}
-
-/* NEWSLETTER */
-.newsletter-box{background:#0A2540;padding:40px 32px;text-align:center;border-radius:0}
-.nl-heading{font-size:22px;font-weight:700;color:#fff;margin-bottom:8px}
-.nl-sub{font-size:14px;color:rgba(255,255,255,.55);margin-bottom:20px}
-.nl-form{display:flex;gap:8px;justify-content:center;max-width:440px;margin:0 auto}
-.nl-form input{flex:1;padding:10px 14px;border-radius:7px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff;font-size:13px}
-.nl-form input::placeholder{color:rgba(255,255,255,.4)}
-.nl-form button{background:#0D7A5F;color:#fff;padding:10px 18px;border-radius:7px;border:none;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
-.nl-note{font-size:11px;color:rgba(255,255,255,.3);margin-top:10px}
-
-/* WA FLOAT */
-.wa-float{position:fixed;bottom:24px;right:24px;background:#25D366;color:#fff;border-radius:50%;width:50px;height:50px;display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;z-index:200;box-shadow:0 2px 12px rgba(0,0,0,.2)}
-
-/* FOOTER */
-.footer{background:#0A2540;padding:32px;border-top:1px solid rgba(255,255,255,.08)}
-.footer-links{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:16px}
-.footer-links a{color:rgba(255,255,255,.4);font-size:12px;text-decoration:none;cursor:pointer}
-.footer-bottom{display:flex;justify-content:space-between;align-items:center}
-.footer-copy{color:rgba(255,255,255,.25);font-size:11px}
-.footer-brand{color:#C05A1A;font-size:11px;font-weight:600}
-
-/* PAGE TABS */
-.page-tabs{display:flex;gap:6px;flex-wrap:wrap;padding:16px;background:#F0F0EC;border-bottom:1px solid #E0E0DC}
-.tab{padding:6px 14px;border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;border:0.5px solid #D0D0CC;background:#fff;color:#555}
-.tab.active{background:#0A2540;color:#fff;border-color:#0A2540}
-.page-section{display:none}
-.page-section.active{display:block}
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(34px,4vw,60px) clamp(28px,4vw,72px);align-items:center;margin:clamp(34px,4vw,64px) 0}.logos img{height:clamp(46px,4.6vw,68px);object-fit:contain}
+.with .mid{font-size:20px}.with .mid+.go{margin-top:8px}
+@media(max-width:900px){.logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.wk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(48px,6vw,100px) 32px;margin-top:clamp(34px,4vw,64px)}.wk a{text-decoration:none;display:block}.wk a:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}.wk h3{margin:18px 0 8px}.wk p{max-width:32em}
+.wk a:nth-child(1){grid-column:1/-1}.wk a:nth-child(1) img{aspect-ratio:21/9;object-fit:cover;object-position:50% 60%}.wk a:nth-child(2){grid-column:1/6}.wk a:nth-child(2) img{aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}.wk a:nth-child(3){grid-column:6/-1;align-self:end}
+@media(max-width:700px){.wk{display:block}.wk a+a{margin-top:44px}.wk a:nth-child(1) img{aspect-ratio:4/3}}
 </style>
+<section class="sec with"><h2 data-bn="যাঁদের সঙ্গে কাজ করেছি">Who I have worked with</h2>
+<div class="logos"><img src="logo-wateraid.webp" alt="WaterAid"><img src="logo-unicef.webp" alt="UNICEF"><img src="logo-generation-unlimited.webp" alt="Generation Unlimited"><img src="logo-malala-fund.webp" alt="Malala Fund"><img src="logo-brac.webp" alt="BRAC"><img src="logo-jaago-foundation.webp" alt="JAAGO Foundation"><img src="logo-alokito-teachers.webp" alt="Alokito Teachers"><img src="logo-sajida-foundation.webp" alt="SAJIDA Foundation"><img src="logo-khan-academy.webp" alt="Khan Academy"><img src="logo-volunteer-for-bangladesh.webp" alt="Volunteer for Bangladesh"><img src="logo-alokito-hridoy.webp" alt="Alokito Hridoy Foundation"><img src="logo-amra-notun.webp" alt="Amra Notun Network"><img src="logo-innovision.webp" alt="Innovision Consulting"><img src="logo-manab-zamin.webp" alt="Daily Manab Zamin"><img src="logo-bdtone24.webp" alt="BDTone24.com"></div>
+<p class="mid" data-bn="আরও আছে আইআরআই ও প্রবাসীর দিগন্ত।">Also IRI and Probashir Diganta.</p><a class="go" href="#about-with" data-bn="কার সঙ্গে কী করেছি">What I did with each of them</a></section>
 
-<!-- <h2 class="sr-only">Interactive mockup of Tanvir Ahamed's personal website tanvirahamed.com, showing homepage layout, inner pages, and design system across multiple sections</h2> -->
+<section class="sec"><h2 data-bn="যে কাজগুলো গড়ছি">What I am building</h2>
+<div class="wk"><a href="#work-hopedrop"><img src="boats.webp" loading="lazy" alt="Wooden boats on a muddy river bank on the coast"><h3 data-bn="হোপড্রপ">HopeDrop</h3><p data-bn="সৌরবিদ্যুতে চলা পানি বিশুদ্ধকরণ ব্যবস্থা। ওয়াটারএইডের সহায়তায় সাতক্ষীরায় পাইলট চলছে।">Water purification that runs on solar power. A pilot is under way in Satkhira with support from WaterAid.</p></a>
+<a href="#work-uddomita"><img src="print.webp" loading="lazy" alt="Deep pink cloth block-printed with orange and white patterns"><h3 data-bn="উদ্যমিতা">Uddomita</h3><p data-bn="সুবিধাবঞ্চিত নারীদের জন্য ব্লক প্রিন্টের কাজ ও আয়।">Block-print work and income for underprivileged women.</p></a>
+<a href="#work-solutionhunt"><img src="winners.webp" loading="lazy" alt="A winning team on stage holding a cheque for BDT 10,000"><h3 data-bn="সলিউশন হান্ট">Solution Hunt</h3><p data-bn="তরুণেরা নিজের এলাকার সমস্যা বেছে নেন, সমাধানের পরিকল্পনা দেন, সেরা দল তহবিল পায়।">Young people pick a problem where they live and plan a solution. The best teams get funding.</p></a></div></section>
 
-<div class="page-tabs">
-  <button class="tab active" onclick="showPage('home',this)">Home</button>
-  <button class="tab" onclick="showPage('about',this)">About</button>
-  <button class="tab" onclick="showPage('impact',this)">Impact Portfolio</button>
-  <button class="tab" onclick="showPage('awards',this)">Awards</button>
-  <button class="tab" onclick="showPage('contact',this)">Work With Me</button>
-  <button class="tab" onclick="showPage('design',this)">Design System</button>
-</div>
+<style>
+.rec{margin-top:var(--gap);background:var(--g);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.rec :focus-visible{outline-color:#fff}.rec>img{height:100%;max-height:1100px;object-fit:cover;object-position:35% 50%}.rec>div{padding:clamp(48px,6vw,110px) var(--pad) clamp(48px,6vw,100px) clamp(20px,6vw,110px)}
+.rec h3{margin-top:clamp(28px,3vw,48px);max-width:17em}.rec p{margin-top:14px;max-width:34em}.rec ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px;margin-top:clamp(36px,4vw,64px)}.rec li b{display:block;font-size:20px;line-height:1.2;margin-bottom:4px}.rec li span{color:#d3e2da;font-size:17px;line-height:1.4;display:block}
+@media(max-width:820px){.rec{grid-template-columns:minmax(0,1fr)}.rec>img{aspect-ratio:1;object-position:50% 40%}.rec>div{padding-left:var(--pad)}}@media(max-width:520px){.rec ul{grid-template-columns:minmax(0,1fr)}}
+.sl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 7vw;align-items:start}.sl li a{display:block;text-decoration:none;padding:20px 0 16px;border-bottom:2px solid var(--line)}.sl li:first-child a{padding-top:0}.sl li a:hover{border-color:var(--g);color:var(--g)}.sl li p{color:var(--soft);margin-top:6px;max-width:32em}.sl figure{margin-top:36px}
+@media(max-width:820px){.sl{grid-template-columns:minmax(0,1fr)}.sl figure{margin-top:28px}}
+</style>
+<section class="rec"><img src="udyog.webp" loading="lazy" alt="Tanvir holding his certificate folder beside the Udyog programme banner"><div><h2 data-bn="স্বীকৃতি">Recognition</h2>
+<h3 data-bn="বাংলাদেশ ব্যাংকের উদ্যোগ কর্মসূচিতে নির্বাচিত উদ্যোক্তা">Selected entrepreneur, Bangladesh Bank’s Udyog programme</h3><p data-bn="হোপড্রপের জন্য ৭৫০-এর বেশি আবেদনকারীর মধ্য থেকে নির্বাচিত হয়েছি। ১০ ডিসেম্বর ২০২৬ ঢাকায় সনদ পেয়েছি।">Chosen for HopeDrop from more than 750 applicants. I received the certificate in Dhaka on 10 December 2026.</p>
+<ul><li><b data-bn="ব্লু বিজনেস আইডিয়া কম্পিটিশন, জাতীয় বিজয়ী">BLUE Business Idea Competition, national winner</b><span data-bn="ওয়াটারএইড ও সুইসকন্ট্যাক্ট">WaterAid and Swisscontact</span></li><li><b data-bn="ইয়াং পিপলস অ্যাকশন টিম">Young People’s Action Team</b><span data-bn="সদস্য, জেনারেশন আনলিমিটেড, ২০২৬ থেকে">Member, Generation Unlimited, since 2026</span></li><li><b data-bn="সাউথ এশিয়া কনভেনিং, ২০২৬">South Asia Convening, 2026</b><span data-bn="তরুণ নেতৃত্বে বাংলাদেশের প্রতিনিধি">Represented Bangladesh on youth leadership</span></li><li><b data-bn="ইমার্জিং লিডার অ্যাওয়ার্ড, ২০২৬">Emerging Leader Award, 2026</b><span data-bn="ভলান্টিয়ার ফর বাংলাদেশ">Volunteer for Bangladesh</span></li><li><b data-bn="ইয়াং চেঞ্জমেকার অ্যাওয়ার্ড, ২০২৪">Young Changemaker Award, 2024</b><span data-bn="ব্র্যাক আমরা নতুন, উদ্যমিতার জন্য">BRAC Amra Notun, for Uddomita</span></li><li><b data-bn="শীর্ষ ১৬ স্টার্টআপ, ২০২৬">Top 16 startup, 2026</b><span data-bn="অ্যাক্সিলারেটিং বাংলাদেশ, ময়মনসিংহ">Accelerating Bangladesh, Mymensingh</span></li></ul></div></section>
 
-<div id="home" class="page-section active">
-<div class="site">
-  <nav class="nav">
-    <div class="nav-logo">TANVIR AHAMED</div>
-    <div class="nav-links">
-      <a>About</a><a>Impact</a><a>Writing</a>
-      <a class="nav-cta">Work With Me →</a>
-    </div>
-  </nav>
+<section class="sec sl"><div><h2 data-bn="আপনার জন্য যা করতে পারি">What I can do for you</h2><figure><img src="whiteboard.webp" loading="lazy" alt="Tanvir speaking beside a whiteboard with the words problem and need circled"></figure></div>
+<ul><li><a href="#services-workshops"><h3 data-bn="টিমের জন্য কর্মশালা">Workshops for your team</h3><p data-bn="এআই, যোগাযোগ বা চাকরির প্রস্তুতি নিয়ে তিন ঘণ্টা">Three hours on AI, communication or job readiness</p></a></li><li><a href="#services-video"><h3 data-bn="কাজের ভিডিও ও গল্প">Video and stories of your work</h3><p data-bn="এনজিও ও প্রতিষ্ঠানের প্রকল্পের জন্য">For the projects of NGOs and institutions</p></a></li><li><a href="#services-talks"><h3 data-bn="বক্তৃতা, প্যানেল ও ফেলোশিপ">Talks, panels and fellowships</h3><p data-bn="তরুণ, পানি, উদ্যোগ ও যোগাযোগ নিয়ে">On youth, water, ventures and communication</p></a></li><li><a href="#services-job"><h3 data-bn="চাকরির প্রস্তুতি">Job readiness</h3><p data-bn="শিক্ষার্থী ও নতুন চাকরিপ্রার্থীদের জন্য">For students and first-time job seekers</p></a></li></ul></section>
 
-  <div class="hero">
-    <div>
-      <div class="hero-name">Tanvir Ahamed · Dhaka, Bangladesh</div>
-      <div class="hero-headline">I build systems that create impact, stories that build authority, and businesses that last.</div>
-      <div class="hero-sub">Social Entrepreneur · Journalist · Founder, ProPact Studio</div>
-      <div class="force-pills">
-        <span class="pill pill-p">🧭 Impact Systems</span>
-        <span class="pill pill-t">📡 Strategic Media</span>
-        <span class="pill pill-o">⚙️ Business Architecture</span>
-      </div>
-      <div class="hero-btns">
-    <button class="btn-primary">Explore My Work</button>
-    <button class="btn-wa">💬 WhatsApp</button>
-</div>
+<section class="sec"><h2 data-bn="সাম্প্রতিক লেখা">From my writing</h2><div class="posts" id="latest"></div><a class="go" href="#writing" data-bn="সব লেখা ও ভিডিও">All writing and video</a></section>
+</section>
 
-</div>
+<!-- ABOUT -->
+<section data-view="about">
+<style>
+.ph{padding:clamp(36px,6vw,96px) var(--pad) 0}.ph h1{font-size:clamp(48px,8.4vw,132px);line-height:.92;letter-spacing:-.035em;color:var(--g);max-width:9em}:lang(bn) .ph h1{line-height:1.16;letter-spacing:0;font-size:clamp(42px,7vw,108px)}.ph p{font-size:clamp(21px,2vw,30px);line-height:1.35;margin-top:24px;max-width:27em}
+.st{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 7vw;align-items:start}.st p{margin-bottom:20px;max-width:34em;font-size:20px}.st .lead{font-size:clamp(25px,2.6vw,40px);line-height:1.2;font-weight:600;letter-spacing:-.015em;text-wrap:balance}:lang(bn) .st .lead{letter-spacing:0;line-height:1.4}
+.tl{margin-top:clamp(30px,4vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:40px 40px}.tl b{display:block;font-size:clamp(38px,3.6vw,56px);line-height:1;color:var(--g);letter-spacing:-.03em;margin-bottom:8px}
+.og{margin-top:clamp(26px,3vw,48px)}.og li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 8em;gap:2px 32px;align-items:baseline;padding:14px 0 10px;border-bottom:1px solid var(--line)}.og b{font-size:clamp(21px,1.9vw,28px);line-height:1.2}.og i{font-style:normal;color:var(--soft);text-align:right}
+.gl{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:clamp(26px,3vw,48px);padding:0 var(--pad) 14px;scroll-padding:0 var(--pad)}.gl figure{flex:none;scroll-snap-align:start}.gl img{height:min(64svh,600px);width:auto;max-width:86vw;object-fit:cover}.gn{display:flex;gap:8px;padding:0 var(--pad)}.gn button{min-height:44px;padding:6px 20px 2px;background:none;border:2px solid var(--g);color:var(--g);font-weight:600;cursor:pointer}.gn button:hover{background:var(--g);color:#fff}
+@media(max-width:820px){.st{grid-template-columns:minmax(0,1fr)}.og li{grid-template-columns:minmax(0,1fr) auto}.og span{grid-column:1/-1;grid-row:2}.gl img{height:420px}}
+</style>
+<div class="ph"><h1 tabindex="-1" data-bn="গ্রাম থেকে শুরু">It started in a village</h1></div>
+<section class="sec st" style="padding-top:clamp(36px,5vw,72px)"><figure><img src="seated.webp" alt="Tanvir in dark clothes sitting on a low wall, looking to one side"></figure><div><p class="lead" data-bn="নেত্রকোনার পূর্বধলার এক গ্রামে বড় হয়েছি। তখন বিদ্যুৎ ছিল না। ব্যাটারি চার্জ দিয়ে সপ্তাহে দুই-তিন দিন টিভি দেখতাম।">I grew up in a village in Purbadhala, Netrokona. There was no electricity. We charged a battery and watched TV two or three days a week.</p>
+<p data-bn="জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে ফিল্ম অ্যান্ড মিডিয়া পড়েছি। তখনই খাবারের অপচয় নিয়ে ‘আওয়াজ’ নামে একটা দল গড়ি, আর ক্যাম্পাস থেকে সংবাদপত্রে লিখতে শুরু করি।">I studied film and media at Jatiya Kabi Kazi Nazrul Islam University. There I started Awaaj, a group against food waste, and began reporting from campus for newspapers.</p>
+<p data-bn="এরপর মাঠের কাজ, স্কুল, তরুণদের দল, আর নিজের উদ্যোগ। যা শিখেছি, করতে করতেই শিখেছি। তাই আগে নিজে করি, তারপর অভিজ্ঞতা জানাই।">Then came field work, schools, youth teams and ventures of my own. I learned most of it by doing it. That is why I do the work first and share what I learned after.</p><a class="btn" href="#work" data-bn="কাজগুলো দেখুন">See the work</a></div></section>
+<section class="sec"><h2 data-bn="বছর ধরে">Year by year</h2><ol class="tl">
+<li><b data-bn="২০২০">2020</b><span data-bn="বিশ্ববিদ্যালয়ে ভর্তি, ভলান্টিয়ার ফর বাংলাদেশে যোগ দিই">Started university and joined Volunteer for Bangladesh</span></li>
+<li><b data-bn="২০২১">2021</b><span data-bn="বিডিটোন২৪-এ রিপোর্টার">Reporter at BDTone24</span></li>
+<li><b data-bn="২০২২">2022</b><span data-bn="মানবজমিনের ক্যাম্পাস প্রতিনিধি, প্রোপ্যাক্ট শুরু">Campus correspondent for Manab Zamin, and started ProPact</span></li>
+<li><b data-bn="২০২৩">2023</b><span data-bn="উদ্যমিতার সহ-প্রতিষ্ঠাতা, প্রথম সলিউশন হান্ট">Co-founded Uddomita and ran the first Solution Hunt</span></li>
+<li><b data-bn="২০২৪">2024</b><span data-bn="ভিবিডি ময়মনসিংহ জেলার সভাপতি, আলোকিত হৃদয়ে যোগ দিই">Led VBD in Mymensingh district and joined Alokito Hridoy</span></li>
+<li><b data-bn="২০২৫">2025</b><span data-bn="হোপড্রপের সহ-প্রতিষ্ঠাতা, ভিবিডি ময়মনসিংহ বিভাগের সাধারণ সম্পাদক">Co-founded HopeDrop and became general secretary of VBD Mymensingh Division</span></li>
+<li><b data-bn="২০২৬">2026</b><span data-bn="ভিবিডি জাতীয় বোর্ড, ইয়াং পিপলস অ্যাকশন টিম, উদ্যোগ">VBD National Board, Young People’s Action Team and Udyog</span></li></ol></section>
+<section class="sec" data-at="about-with"><h2 data-bn="যাঁদের সঙ্গে কাজ করেছি">Who I have worked with</h2><ul class="og" id="orgs"></ul></section>
+<section data-at="about-travel" style="padding-top:var(--gap)"><h2 style="padding:0 var(--pad)" data-bn="পথে পথে">On the road</h2><div class="gl" id="gl" tabindex="0" role="region" aria-label="Travel photographs"></div><div class="gn"><button type="button" id="gp" data-bn="আগের ছবি">Previous</button><button type="button" id="gx" data-bn="পরের ছবি">Next</button></div></section>
+</section>
 
-<div class="hero-photo">
-    <img src="tanvir.png" alt="Tanvir Ahamed">
-</div>
+<!-- WORK -->
+<section data-view="work">
+<style>
+.pj{padding-top:var(--gap)}.pj>img{height:min(56vw,86svh);object-fit:cover}.pj .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 7vw;padding:clamp(28px,4vw,60px) var(--pad) 0;align-items:start}.pj p{margin-top:18px;max-width:33em;font-size:20px}.pj h2{color:var(--g)}
+.fx{margin-top:26px}.fx li{padding:12px 0 8px;border-bottom:1px solid var(--line);font-weight:500}
+.pj.b{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 7vw;padding-inline:var(--pad);align-items:center}.pj.b img{height:auto}
+@media(max-width:820px){.pj>img{height:74vw}.pj .in,.pj.b{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ph"><h1 tabindex="-1" data-bn="কাজ">Work</h1><p data-bn="দুটি উদ্যোগ, একটি তরুণদের প্রতিযোগিতা, আর ছয় বছরের স্বেচ্ছাসেবা ও স্কুলের কাজ।">Two ventures, one youth competition, and six years of volunteer and school work.</p></div>
+<article class="pj" data-at="work-hopedrop" style="padding-top:clamp(36px,5vw,72px)"><img src="field.webp" style="object-position:35% 75%" alt="Tanvir collecting water from a public tap on a field visit"><div class="in"><div><h2>HopeDrop</h2><p data-bn="উপকূলে চারদিকে পানি, কিন্তু খাওয়ার পানি কম। হোপড্রপ সৌরবিদ্যুতে চলা পানি বিশুদ্ধকরণ ব্যবস্থা নকশা ও তৈরি করে।">On the coast there is water everywhere and little of it is safe to drink. HopeDrop designs and builds water purification systems that run on solar power.</p><p data-bn="আমি সহ-প্রতিষ্ঠাতা ও সিওও। ব্যবসার পরিকল্পনা, অংশীদারত্ব আর মাঠের কাজ দেখি।">I am co-founder and COO. I lead the business plan, the partnerships and the work in the field.</p><ul class="fx"><li data-bn="ওয়াটারএইডের সহায়তায় সাতক্ষীরায় পাইলট চলছে">Pilot under way in Satkhira with support from WaterAid</li><li data-bn="জাতীয় বিজয়ী, ব্লু বিজনেস আইডিয়া কম্পিটিশন">National winner, BLUE Business Idea Competition</li><li data-bn="বাংলাদেশ ব্যাংকের উদ্যোগ কর্মসূচিতে নির্বাচিত">Selected for Bangladesh Bank’s Udyog programme</li></ul></div><div><figure><img src="water-aid.webp" loading="lazy" alt="Tanvir and a WaterAid representative signing papers"><figcaption data-bn="ওয়াটারএইডের সঙ্গে চুক্তি সই">Signing the agreement with WaterAid</figcaption></figure><figure style="margin-top:28px"><img src="tank.webp" style="aspect-ratio:4/3;object-fit:cover;object-position:50% 75%" loading="lazy" alt="Filling a sample bottle at a large blue water tank"><figcaption data-bn="পানির নমুনা নেওয়া">Taking a water sample</figcaption></figure></div></div></article>
+<article class="pj b" data-at="work-uddomita"><figure><img src="class.webp" loading="lazy" alt="A session for women in a classroom with an Uddomita banner"></figure><div><h2 data-bn="উদ্যমিতা">Uddomita</h2><p data-bn="সুবিধাবঞ্চিত নারীরা এখানে ব্লক প্রিন্টের কাজ শেখেন, তারপর সেই কাজ থেকে আয় করেন। ২০২৩ সালে ময়মনসিংহে শুরু করেছি।">Underprivileged women learn block printing here, then earn from it. We started in Mymensingh in 2023.</p><ul class="fx"><li data-bn="সহ-প্রতিষ্ঠাতা">Co-founder</li><li data-bn="ব্র্যাক আমরা নতুন ইয়াং চেঞ্জমেকার অ্যাওয়ার্ড, ২০২৪">BRAC Amra Notun Young Changemaker Award, 2024</li></ul></div></article>
+<article class="pj" data-at="work-solutionhunt"><img src="hunt.webp" style="object-position:50% 25%" loading="lazy" alt="Tanvir on stage at Solution Hunt 2.0 with arms open"><div class="in"><div><h2 data-bn="সলিউশন হান্ট">Solution Hunt</h2><p data-bn="তরুণেরা নিজের এলাকার একটা সমস্যা বেছে নেন, কারণ খোঁজেন, আর এমন সমাধান দেন যেটা সত্যিই করা যায়। ২০২৩ সালে শুরু। ভলান্টিয়ার ফর বাংলাদেশ ময়মনসিংহের আয়োজন।">Young people choose a problem where they live, find its cause and plan a solution they can carry out. It began in 2023 and is run by Volunteer for Bangladesh in Mymensingh.</p><ul class="fx"><li data-bn="২.০-তে বিজয়ী দল পেয়েছে ১০,০০০ টাকা করে">In 2.0, each winning team received BDT 10,000</li><li data-bn="৩.০-এর প্রস্তুতি চলছে">Solution Hunt 3.0 is being prepared</li></ul></div><figure><img src="everyone.webp" loading="lazy" alt="Participants and organisers of Solution Hunt 2.0 on stage with cheques"><figcaption data-bn="সলিউশন হান্ট ২.০-এর সবাই">Everyone at Solution Hunt 2.0</figcaption></figure></div></article>
+<article class="pj b" data-at="work-vbd"><div><h2 data-bn="ভলান্টিয়ার ফর বাংলাদেশ">Volunteer for Bangladesh</h2><p data-bn="সাধারণ সদস্য হিসেবে শুরু করেছিলাম ২০২০ সালে। জেলা ও বিভাগের দায়িত্ব শেষে এখন জাতীয় বোর্ডের নির্বাহী সদস্য। ব্র্যাক, জাগো, ভিবিডি ও নিজের উদ্যোগ মিলিয়ে ১,৬০০-এর বেশি তরুণের দক্ষতা উন্নয়নে সরাসরি কাজ করেছি।">I joined as a general member in 2020. After leading at district and division level, I now sit on the national board. Across BRAC, JAAGO, VBD and my own work, I have helped more than 1,600 young people build their skills.</p></div><figure><img src="youth.webp" loading="lazy" alt="Volunteers in yellow standing in the shape of a V on a river bank, seen from above"></figure></article>
+<article class="pj b" data-at="work-schools"><figure><img src="teachers.webp" loading="lazy" alt="Teachers in a workshop, one man leaning in to explain"><figcaption data-bn="মালালা ফান্ড প্রকল্পের শিক্ষক কর্মশালা">A teacher workshop on the Malala Fund project</figcaption></figure><div><h2 data-bn="স্কুলের সঙ্গে কাজ">Work with schools</h2><p data-bn="আলোকিত হৃদয় ও আলোকিত টিচার্সে প্রকল্প, মার্কেটিং ও যোগাযোগ দেখি। এ পর্যন্ত ২০০-এর বেশি স্কুলের সঙ্গে কাজ করেছি। মালালা ফান্ডের প্রকল্পে আমাদের লক্ষ্য ছিল মেয়েদের স্কুলে ধরে রাখা।">At Alokito Hridoy and Alokito Teachers I look after projects, marketing and communication. I have worked with more than 200 schools. On the Malala Fund project, our aim was to keep girls in school.</p></div></article>
+</section>
 
-</div>
+<!-- SERVICES -->
+<section data-view="services">
+<style>
+.sv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 7vw;align-items:start;padding-top:clamp(56px,7vw,112px)}.sv p{margin-top:0;max-width:34em;font-size:20px}.sv li{padding:10px 0 6px;border-bottom:1px solid var(--line)}.sv ul{margin:18px 0 8px}
+.ask{margin-top:var(--gap);background:#eaf1ed;padding:clamp(48px,6vw,104px) var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px 7vw;align-items:start}.ask h2+p{margin-top:16px;max-width:26em;font-size:20px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ch label{position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.ch span{display:block;background:#fff;border:2px solid #b7cbc0;padding:11px 16px 7px;font-weight:500;line-height:1.25}.ch input:checked+span{background:var(--g);border-color:var(--g);color:#fff}.ch input:focus-visible+span{outline:3px solid var(--g);outline-offset:3px}
+.f{display:block;margin-top:22px;font-weight:600}.f input,.f textarea{display:block;width:100%;margin-top:6px;background:#fff;border:2px solid #b7cbc0;padding:12px 14px 8px;font-size:18px;font-weight:400;min-height:52px;border-radius:0}.f textarea{min-height:104px;resize:vertical}legend{font-weight:600;padding:0}.ask .btn{margin-top:26px}.ask small{display:block;margin-top:14px;font-size:16px;color:#3f4d46}
+@media(max-width:820px){.sv,.ask{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ph"><h1 tabindex="-1" data-bn="সেবা">Services</h1><p data-bn="টিম, প্রতিষ্ঠান, আয়োজক আর চাকরিপ্রার্থীদের জন্য।">For teams, institutions, event organisers and job seekers.</p></div>
+<article class="sec sv" data-at="services-workshops"><h2 data-bn="টিমের জন্য কর্মশালা">Workshops for your team</h2><div><p data-bn="তিন ঘণ্টার কর্মশালা, আপনার টিমের নিজের কাজ দিয়ে। বিশ্ববিদ্যালয়, এনজিও ও কোম্পানির জন্য।">Three hours, built around your team’s own work. For universities, NGOs and companies.</p><ul><li data-bn="দৈনন্দিন কাজে এআই">AI in daily work</li><li data-bn="যোগাযোগ ও উপস্থাপনা">Communication and presenting</li><li data-bn="চাকরির প্রস্তুতি">Job readiness</li></ul><a class="go" href="#services-write" data-w="0" data-bn="কর্মশালা নিয়ে লিখুন">Write to me about a workshop</a></div></article>
+<article class="sec sv" data-at="services-video"><h2 data-bn="কাজের ভিডিও ও গল্প">Video and stories of your work</h2><div><p data-bn="মাঠের কাজ মানুষ না দেখলে বিশ্বাস করে না। আমার প্রোপ্যাক্ট স্টুডিও এনজিও ও প্রতিষ্ঠানের জন্য কাজ করে।">People trust field work when they can see it. My ProPact Studio works for NGOs and institutions.</p><ul><li data-bn="প্রকল্পের ভিডিও ও ছবি">Project video and photographs</li><li data-bn="কমিউনিকেশন পরিকল্পনা">Communication plans</li></ul><a class="go" href="#services-write" data-w="1" data-bn="প্রকল্প নিয়ে লিখুন">Write to me about a project</a></div></article>
+<figure class="sec" style="padding-inline:0"><img src="panel.webp" style="height:min(56vw,86svh);object-fit:cover" loading="lazy" alt="Six people on a panel in front of a Carnival of Change 2024 screen"><figcaption style="padding:0 var(--pad)" data-bn="প্যানেলে, কার্নিভাল অব চেঞ্জ ২০২৪">On the panel at Carnival of Change 2024</figcaption></figure>
+<article class="sec sv" data-at="services-talks"><h2 data-bn="বক্তৃতা, প্যানেল ও ফেলোশিপ">Talks, panels and fellowships</h2><div><p data-bn="সাউথ এশিয়া কনভেনিংয়ে বাংলাদেশের আর ওয়াটারএইড ও দ্য বিজনেস স্ট্যান্ডার্ডের গোলটেবিলে হোপড্রপের প্রতিনিধিত্ব করেছি।">I have represented Bangladesh at the South Asia Convening, and HopeDrop at a roundtable by WaterAid and The Business Standard.</p><ul><li data-bn="তরুণ নেতৃত্ব ও স্বেচ্ছাসেবা">Youth leadership and volunteering</li><li data-bn="পানি ও জলবায়ু">Water and climate</li><li data-bn="উদ্যোগ গড়া">Building ventures</li><li data-bn="মিডিয়া, যোগাযোগ ও এআই">Media, communication and AI</li></ul><a class="go" href="#services-write" data-w="2" data-bn="আমন্ত্রণ জানান">Send an invitation</a></div></article>
+<article class="sec sv" data-at="services-job"><h2 data-bn="চাকরির প্রস্তুতি">Job readiness</h2><div><p data-bn="চাকরির নিশ্চয়তা দিই না, সরাসরি মতামত দিই। যাঁরা সত্যিই সময় দিতে চান, তাঁদের জন্য।">I do not promise a job. I give honest feedback, to people who are ready to put in the time.</p><ul><li data-bn="সিভি ও মক ইন্টারভিউ">CVs and mock interviews</li><li data-bn="এআই ও ডিজিটাল দক্ষতা">AI and digital skills</li><li data-bn="বাস্তব কাজের অনুশীলন">Practice on real work</li></ul><a class="go" href="#services-write" data-w="3" data-bn="প্রোগ্রাম সম্পর্কে জানতে লিখুন">Ask about the programme</a><br><a class="go" href="#tools" data-bn="আগে বিনা মূল্যের টুলগুলো দেখুন">Try the free tools first</a></div></article>
+<form class="ask" id="ask" data-at="services-write"><div><h2 data-bn="আমাকে লিখুন">Write to me</h2><p data-bn="কয়েকটা কথা লিখুন। হোয়াটসঅ্যাপে আপনার বার্তাটা তৈরি হয়ে খুলবে, পাঠাবেন আপনি।">Fill in a few lines. WhatsApp opens with your message ready, and you press send.</p></div>
+<div><fieldset><legend data-bn="কী দরকার?">What do you need?</legend><div class="ch"><label><input type="radio" name="w" id="w0" checked><span data-bn="কর্মশালা">A workshop</span></label><label><input type="radio" name="w" id="w1"><span data-bn="ভিডিও বা কমিউনিকেশন">Video or communication</span></label><label><input type="radio" name="w" id="w2"><span data-bn="বক্তা বা প্যানেলিস্ট">A speaker or panellist</span></label><label><input type="radio" name="w" id="w3"><span data-bn="চাকরির প্রস্তুতি">Job readiness</span></label></div></fieldset>
+<label class="f"><span data-bn="আপনার নাম ও প্রতিষ্ঠান">Your name and organisation</span><input id="who" autocomplete="name"></label><label class="f"><span data-bn="কবে?">When?</span><input id="when"></label><label class="f"><span data-bn="আর কিছু জানাতে চান?">Anything else I should know?</span><textarea id="more"></textarea></label>
+<a class="btn" id="send" href="https://wa.me/8801987890755" data-bn="হোয়াটসঅ্যাপে খুলুন">Open in WhatsApp</a><small><span data-bn="ইমেইলে লিখতে চাইলে:">Prefer email?</span> <a href="mailto:tanvirahmedjooy@gmail.com">tanvirahmedjooy@gmail.com</a></small></div></form>
+</section>
 
-  <div class="logo-strip">
-    <span>RECOGNIZED BY</span>
-    <span>JAAGO Foundation</span><span>WaterAid</span><span>Swisscontact</span>
-    <span>BRAC</span><span>World Bank</span><span>UNICEF</span>
-    <span>Alokito Hridoy Foundation</span><span>The Business Standard</span>
-  </div>
+<!-- WRITING -->
+<section data-view="writing">
+<style>
+.posts{margin-top:clamp(26px,3vw,48px)}.posts details{border-top:2px solid var(--line)}.posts details:last-child{border-bottom:2px solid var(--line)}.posts summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:baseline;padding:22px 0 16px}.posts summary::-webkit-details-marker{display:none}.posts summary:hover h3{color:var(--g)}.posts h3{line-height:1.2;max-width:24em}.posts h3:lang(bn){line-height:1.4;letter-spacing:0}.posts summary span{color:var(--g);font-weight:600}
+.posts .bd{max-width:36em;padding-bottom:22px;font-size:20px}.posts .bd p{margin-bottom:14px}
+.vd{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 6vw;align-items:center}.vd p{margin:16px 0 20px;max-width:28em;font-size:20px}@media(max-width:820px){.vd{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ph"><h1 tabindex="-1" data-bn="লেখা ও ভিডিও">Writing and video</h1><p data-bn="কাজ করতে গিয়ে যা দেখি, যা শিখি, যেখানে আটকাই।">What I see, learn and get stuck on while doing the work.</p></div>
+<section class="sec" style="padding-top:clamp(36px,5vw,72px)"><div class="posts" id="posts"></div></section>
+<section class="sec vd"><img src="podium.webp" loading="lazy" alt="Tanvir speaking at a wooden podium"><div><h2 data-bn="ভিডিও">Video</h2><p data-bn="হোপড্রপের মাঠের কাজ, কাজের অভিজ্ঞতা আর দৈনন্দিন ভাবনা নিয়ে ছোট ভিডিও করি।">I make short videos about HopeDrop in the field, work, and what is on my mind.</p><a class="btn" href="https://www.facebook.com/tanvirahamedjooy/reels" data-bn="ফেসবুকে রিল দেখুন">Watch reels on Facebook</a></div></section>
+</section>
 
-  <div class="stats">
-    <div class="stat"><div class="stat-num">2,000+</div><div class="stat-label">Volunteers Led</div></div>
-    <div class="stat"><div class="stat-num">৳800K</div><div class="stat-label">Grant Won</div></div>
-    <div class="stat"><div class="stat-num" style="color:#4A3A8C">3×</div><div class="stat-label">National Awards</div></div>
-    <div class="stat"><div class="stat-num">25,000+</div><div class="stat-label">Students Reached</div></div>
-  </div>
+<!-- TOOLS -->
+<section data-view="tools">
+<style>
+.tool{padding-top:var(--gap);padding-inline:var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 7vw;align-items:start}.tool h2+p{margin-top:16px;max-width:26em;font-size:20px}.tool+.tool{border:0}
+.ck label{display:flex;gap:16px;padding:14px 0 10px;border-bottom:1px solid var(--line);cursor:pointer;font-size:20px;line-height:1.35}.ck input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--g);background:#fff;cursor:pointer}.ck input:checked{background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M4 12.5l5.5 5.5L20 6.5'/%3E%3C/svg%3E") center/20px no-repeat}
+.res{display:block;margin-top:22px;background:#eaf1ed;padding:22px 24px 16px;font-size:21px;line-height:1.45;font-weight:500}.row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:18px}.tool .f:first-child{margin-top:0}
+.q{font-size:clamp(28px,3vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.02em;min-height:3.5em;text-wrap:balance}:lang(bn) .q{letter-spacing:0;line-height:1.35}.tm{height:8px;background:var(--line);margin-top:20px}.tm i{display:block;height:100%;width:0;background:var(--g)}
+@media(max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ph"><h1 tabindex="-1" data-bn="বিনা মূল্যের টুল">Free tools</h1><p data-bn="চাকরির প্রস্তুতি আর নতুন ভাবনা গোছানোর জন্য। কিছু জমা দিতে হয় না, আপনার লেখা আপনার ব্রাউজারেই থাকে।">For getting ready for work and for sorting out a new idea. Nothing is submitted; what you type stays in your browser.</p></div>
+<section class="tool" data-at="tools-cv" style="padding-top:clamp(48px,6vw,96px)"><div><h2 data-bn="সিভি যাচাই">CV check</h2><p data-bn="আবেদনের আগে দেখে নিন। যেগুলো ঠিক আছে, সেগুলোতে টিক দিন।">Before you apply, tick what is already true of your CV.</p></div><div><div class="ck" id="cv"></div><output class="res" id="cvo"></output></div></section>
+<section class="tool" data-at="tools-problem"><div><h2 data-bn="সমস্যাটা লিখে ফেলুন">Write down the problem</h2><p data-bn="সলিউশন হান্টের প্রথম প্রশ্ন: আমরা কি ঠিক সমস্যাটা ধরেছি? চারটা উত্তর দিন, একটা পরিষ্কার বাক্য পাবেন।">The first question at Solution Hunt: are we solving the right problem? Give four answers and get one clear statement.</p></div><div><label class="f"><span data-bn="কাদের সমস্যা?">Who has the problem?</span><input id="p0"></label><label class="f"><span data-bn="তাঁরা কী করতে চান?">What are they trying to do?</span><input id="p1"></label><label class="f"><span data-bn="কোথায় আটকে যান?">What gets in the way?</span><input id="p2"></label><label class="f"><span data-bn="এতে কী ক্ষতি হয়?">What does it cost them?</span><input id="p3"></label><output class="res" id="pout"></output><div class="row"><button class="btn" type="button" id="copy" data-bn="কপি করুন">Copy</button><span id="cps" role="status"></span></div></div></section>
+<section class="tool" data-at="tools-interview"><div><h2 data-bn="ইন্টারভিউ অনুশীলন">Interview practice</h2><p data-bn="প্রশ্নটা পড়ুন, মুখে বলে উত্তর দিন। দেড় মিনিট সময়।">Read the question and answer out loud. You have ninety seconds.</p></div><div><p class="q" id="q"></p><div class="tm"><i id="tb"></i></div><div class="row"><button class="btn" type="button" id="ts"></button><button class="go" type="button" id="qn" style="background:none;border:0;cursor:pointer;text-decoration:underline" data-bn="অন্য প্রশ্ন">Another question</button><span id="tl" role="timer"></span></div><output class="res" id="qh"></output></div></section>
+</section>
 
-  <div class="section">
-    <div class="section-label label-n">What makes me different</div>
-    <div class="section-heading">Three forces. One rare intersection.</div>
-    <div class="section-sub">Most professionals master one discipline. I have spent 6 years building verified expertise across three — and they amplify each other.</div>
-    <div class="force-grid">
-      <div class="force-card force-card-p">
-        <div class="force-icon">🧭</div>
-        <div class="force-title">Impact Systems</div>
-        <div class="force-desc">Building community development frameworks at scale. Systems that outlast the person running them.</div>
-        <div class="force-stats">125+ projects · 2,000+ volunteers · 3 awards</div>
-      </div>
-      <div class="force-card force-card-t">
-        <div class="force-icon">📡</div>
-        <div class="force-title">Strategic Media</div>
-        <div class="force-desc">Using film, journalism, and storytelling to make impact visible, credible, and persuasive.</div>
-        <div class="force-stats">Film grad · Published journalist · Comms executive</div>
-      </div>
-      <div class="force-card force-card-o">
-        <div class="force-icon">⚙️</div>
-        <div class="force-title">Business Architecture</div>
-        <div class="force-desc">Designing ventures and systems that generate both revenue and social value simultaneously.</div>
-        <div class="force-stats">1.5M BDT revenue · World Bank accelerator</div>
-      </div>
-    </div>
-  </div>
+<!-- COMMUNITY -->
+<section data-view="community">
+<div class="ph"><h1 tabindex="-1" data-bn="কমিউনিটি">Community</h1><p data-bn="যাঁরা কাজ করতে করতে শিখতে চান, তাঁদের জন্য একটা হোয়াটসঅ্যাপ কমিউনিটি গড়ছি।">I am starting a WhatsApp community for people who want to learn by doing.</p><a class="btn" style="margin-top:28px" href="https://wa.me/8801987890755?text=Hello%20Tanvir%2C%20please%20add%20me%20to%20your%20community." data-bn="যুক্ত হতে চাই">Ask to join</a></div>
+<figure class="sec" style="padding-inline:0"><img src="circle.webp" style="height:min(56vw,86svh);object-fit:cover;object-position:50% 62%" loading="lazy" alt="Dozens of young volunteers sitting in a circle under a tree"></figure>
+<section class="sec sl"><h2 data-bn="আমাকে অনুসরণ করুন">Follow along</h2><ul><li><a href="https://www.facebook.com/tanvirahamedjooy"><h3 data-bn="ফেসবুক">Facebook</h3><p data-bn="লেখা, রিল আর প্রতিদিনের কাজ">Writing, reels and daily work</p></a></li><li><a href="https://www.linkedin.com/in/tanvirahamedjooy"><h3 data-bn="লিংকডইন">LinkedIn</h3><p data-bn="পেশাগত কাজ ও অভিজ্ঞতা">Professional work and experience</p></a></li></ul></section>
+</section>
+</main>
 
-  <div class="section section-alt">
-    <div class="section-label label-t">What I've built</div>
-    <div class="section-heading">Ventures with real results.</div>
-    <div class="venture-grid">
-      <div class="venture-card">
-        <span class="v-tag v-tag-m">🧭 + ⚙️</span>
-        <div class="v-name">HopeDrop</div>
-        <div class="v-result">🏆 800,000 BDT National Grant</div>
-        <div class="v-desc">Solar-powered clean water for flood-hit coastal Bangladesh.</div>
-        <div class="v-link">View case study →</div>
-      </div>
-      <div class="venture-card">
-        <span class="v-tag v-tag-p">🧭 Impact</span>
-        <div class="v-name">Uddomita</div>
-        <div class="v-result">🏆 BRAC Young Changemaker 2024</div>
-        <div class="v-desc">Economic freedom for women through block-printing.</div>
-        <div class="v-link">View case study →</div>
-      </div>
-      <div class="venture-card">
-        <span class="v-tag v-tag-o">⚙️ Business</span>
-        <div class="v-name">ProPact Studio</div>
-        <div class="v-result">AI-Powered Personal Branding Agency</div>
-        <div class="v-desc">I help professionals build the authority they've earned.</div>
-        <div class="v-link">Visit ProPact Studio →</div>
-      </div>
-      <div class="venture-card">
-        <span class="v-tag v-tag-o">⚙️ Business</span>
-        <div class="v-name">Pro Pact</div>
-        <div class="v-result">1.2–1.5M BDT annual revenue</div>
-        <div class="v-desc">B2B wholesale and e-commerce built from zero.</div>
-        <div class="v-link">Learn more →</div>
-      </div>
-      <div class="venture-card">
-        <span class="v-tag v-tag-p">🧭 Impact</span>
-        <div class="v-name">VBD Network</div>
-        <div class="v-result">🏆 Emerging Leader Award 2026</div>
-        <div class="v-desc">Bangladesh's largest youth volunteer division network.</div>
-        <div class="v-link">Learn more →</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="quote-block">
-    <div class="quote-bar"></div>
-    <div class="quote-text">"I sold vegetables at a village bazaar in Mymensingh at age 10. By 23, I was leading 2,000 volunteers across 4 districts — elected with 100% unanimous support. Everything I know about leadership, I learned in the field."</div>
-    <div class="quote-attr">— Tanvir Ahamed</div>
-    <button class="quote-btn">Read My Full Story →</button>
-  </div>
-
-  <div class="studio-cta">
-    <div class="section-label label-o">ProPact Studio</div>
-    <div class="section-heading" style="color:#0A2540">You've built expertise. Let's make it visible.</div>
-    <div class="section-sub">I help professionals, educators, NGO leaders, and founders build authority online through AI-powered personal branding and digital systems.</div>
-    <div class="studio-stages">
-      <div class="stage">
-        <div class="stage-num">Stage 1</div>
-        <div class="stage-title">Digital Readiness</div>
-        <div class="stage-desc">Brand identity, website, content strategy, lead generation</div>
-      </div>
-      <div class="stage">
-        <div class="stage-num">Stage 2</div>
-        <div class="stage-title">Brand OS</div>
-        <div class="stage-desc">AI content, scheduling, WhatsApp automation, engagement</div>
-      </div>
-      <div class="stage">
-        <div class="stage-num">Stage 3</div>
-        <div class="stage-title">Authority Growth</div>
-        <div class="stage-desc">Thought leadership, video content, expert positioning</div>
-      </div>
-    </div>
-    <button class="studio-btn">Work With ProPact Studio →</button>
-  </div>
-
-  <div class="section">
-    <div class="section-label label-t">From the field</div>
-    <div class="section-heading">Latest writing.</div>
-    <div class="blog-grid">
-      <div class="blog-card">
-        <div class="blog-force-bar bar-p"></div>
-        <div class="blog-body">
-          <div class="blog-tag">🧭 Impact Systems</div>
-          <div class="blog-title">How HopeDrop beat 315 teams to win 800,000 BDT</div>
-          <div class="blog-meta">8 min read · June 2026</div>
-        </div>
-      </div>
-      <div class="blog-card">
-        <div class="blog-force-bar bar-t"></div>
-        <div class="blog-body">
-          <div class="blog-tag">📡 Strategic Media</div>
-          <div class="blog-title">Why your LinkedIn profile is losing you opportunities</div>
-          <div class="blog-meta">5 min read · June 2026</div>
-        </div>
-      </div>
-      <div class="blog-card">
-        <div class="blog-force-bar bar-o"></div>
-        <div class="blog-body">
-          <div class="blog-tag">⚙️ Business Architecture</div>
-          <div class="blog-title">What building a 1.5M BDT business taught me about systems</div>
-          <div class="blog-meta">6 min read · May 2026</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="newsletter-box">
-    <div class="nl-heading">Join 1,000+ readers.</div>
-    <div class="nl-sub">Weekly insights on social impact, storytelling, and building authority — from the field.</div>
-    <div class="nl-form">
-      <input type="email" placeholder="Your email address">
-      <button>Subscribe →</button>
-    </div>
-    <div class="nl-note">No spam. Unsubscribe anytime.</div>
-  </div>
-
-  <div class="footer">
-    <div class="footer-links">
-      <a>About</a><a>Impact Portfolio</a><a>ProPact Studio</a>
-      <a>Writing</a><a>Awards</a><a>Speaking</a><a>Work With Me</a>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-copy">© 2026 Tanvir Ahamed · tanvirahamed.com</div>
-      <div class="footer-brand">Powered by ProPact Studio</div>
-    </div>
-  </div>
-</div>
-<div class="wa-float" title="Chat on WhatsApp">💬</div>
-</div>
-
-<div id="about" class="page-section">
-<div class="site">
-  <nav class="nav"><div class="nav-logo">TANVIR AHAMED</div><div class="nav-links"><a>About</a><a>Impact</a><a>ProPact Studio</a><a class="nav-cta">Work With Me →</a></div></nav>
-  <div style="background:#0A2540;padding:56px 32px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:14px">About</div>
-    <div style="font-size:28px;font-weight:700;color:#fff;max-width:560px;line-height:1.35">From a village in Mymensingh to building systems that matter.</div>
-  </div>
-  <div class="section">
-    <div class="section-label label-n">The origin</div>
-    <div class="section-heading">4 life phases that made me.</div>
-    <div style="margin-top:24px">
-      <div style="display:grid;grid-template-columns:80px 1fr;gap:0;margin-bottom:0">
-        <div style="display:flex;flex-direction:column;align-items:center"><div style="width:12px;height:12px;background:#4A3A8C;border-radius:50%;margin-top:4px"></div><div style="width:2px;flex:1;background:#E5E5E0;margin:4px 0"></div></div>
-        <div style="padding-bottom:28px"><div style="font-size:11px;font-weight:700;color:#4A3A8C;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">2002–2013 · Phase 1</div><div style="font-size:15px;font-weight:700;color:#0A2540;margin-bottom:6px">Rural Foundations & Early Entrepreneurial Sparks</div><div style="font-size:13px;color:#666;line-height:1.6">Born in Dattakonia Village, Mymensingh. Sold vegetables at the local bazaar. Built weighing scales from scratch. Set up festival stalls. The entrepreneurial instinct was always there.</div></div>
-
-        <div style="display:flex;flex-direction:column;align-items:center"><div style="width:12px;height:12px;background:#0D7A5F;border-radius:50%;margin-top:4px"></div><div style="width:2px;flex:1;background:#E5E5E0;margin:4px 0"></div></div>
-        <div style="padding-bottom:28px"><div style="font-size:11px;font-weight:700;color:#0D7A5F;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">2014–2017 · Phase 2</div><div style="font-size:15px;font-weight:700;color:#0A2540;margin-bottom:6px">Social Exploration & First Joint Ventures</div><div style="font-size:13px;color:#666;line-height:1.6">Moved closer to high school. Expanded social circle. First joint ventures with friends at the Boishakhi Mela. First real lessons in partnership and retail management.</div></div>
-
-        <div style="display:flex;flex-direction:column;align-items:center"><div style="width:12px;height:12px;background:#0A2540;border-radius:50%;margin-top:4px"></div><div style="width:2px;flex:1;background:#E5E5E0;margin:4px 0"></div></div>
-        <div style="padding-bottom:28px"><div style="font-size:11px;font-weight:700;color:#0A2540;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">2017–2025 · Phase 3</div><div style="font-size:15px;font-weight:700;color:#0A2540;margin-bottom:6px">The Urban Launchpad & Professional Genesis</div><div style="font-size:13px;color:#666;line-height:1.6">Mymensingh city. University. Film & Media Studies. Self-taught digital skills. Formal careers in media, business, and volunteer leadership. This era built the 3 forces.</div></div>
-
-        <div style="display:flex;flex-direction:column;align-items:center"><div style="width:12px;height:12px;background:#C05A1A;border-radius:50%;margin-top:4px"></div><div style="width:2px;flex:1;background:transparent"></div></div>
-        <div style="padding-bottom:0"><div style="font-size:11px;font-weight:700;color:#C05A1A;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">2025–Now · Phase 4</div><div style="font-size:15px;font-weight:700;color:#0A2540;margin-bottom:6px">Executive Leadership & Venture Acceleration</div><div style="font-size:13px;color:#666;line-height:1.6">Dhaka. Full-time corporate executive. Division General Secretary. Founding ProPact Studio. Leading HopeDrop pilot. Pursuing international Master's opportunities.</div></div>
-      </div>
-    </div>
-  </div>
-  <div style="background:#F5F5F0;padding:32px;text-align:center">
-    <div style="font-size:14px;color:#666;margin-bottom:14px">Want the full detailed CV?</div>
-    <button style="background:#0A2540;color:#fff;padding:10px 24px;border-radius:7px;border:none;font-size:13px;font-weight:600;cursor:pointer">Download Full CV →</button>
-  </div>
-  <div class="footer"><div class="footer-bottom"><div class="footer-copy">© 2026 Tanvir Ahamed</div><div class="footer-brand">Powered by ProPact Studio</div></div></div>
-</div>
-</div>
-
-<div id="impact" class="page-section">
-<div class="site">
-  <nav class="nav"><div class="nav-logo">TANVIR AHAMED</div><div class="nav-links"><a>About</a><a>Impact</a><a>ProPact Studio</a><a class="nav-cta">Work With Me →</a></div></nav>
-  <div style="background:#0A2540;padding:56px 32px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:14px">Impact Portfolio</div>
-    <div style="font-size:28px;font-weight:700;color:#fff;max-width:480px;line-height:1.35">Not case studies. Evidence.</div>
-  </div>
-  <div class="section">
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px">
-      <button style="padding:6px 16px;border-radius:20px;border:0.5px solid #0A2540;background:#0A2540;color:#fff;font-size:12px;font-weight:600;cursor:pointer">All</button>
-      <button style="padding:6px 16px;border-radius:20px;border:0.5px solid #D0D0CC;background:#fff;color:#666;font-size:12px;cursor:pointer">🧭 Impact Systems</button>
-      <button style="padding:6px 16px;border-radius:20px;border:0.5px solid #D0D0CC;background:#fff;color:#666;font-size:12px;cursor:pointer">📡 Strategic Media</button>
-      <button style="padding:6px 16px;border-radius:20px;border:0.5px solid #D0D0CC;background:#fff;color:#666;font-size:12px;cursor:pointer">⚙️ Business</button>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px">
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;overflow:hidden">
-        <div style="height:4px;background:#4A3A8C"></div>
-        <div style="padding:20px">
-          <span class="v-tag v-tag-m" style="margin-bottom:10px;display:inline-block">🧭 Impact + ⚙️ Business</span>
-          <div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:6px">HopeDrop</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600;margin-bottom:10px">🏆 800,000 BDT · National Winner · WaterAid × Swisscontact</div>
-          <div style="font-size:12px;color:#666;line-height:1.6;margin-bottom:12px"><strong>Problem:</strong> Coastal communities lose clean water during floods.<br><strong>Solution:</strong> Mobile solar-powered RO purification system.<br><strong>Result:</strong> National winner from 315 teams. Pilot in Satkhira.</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600">View full case study →</div>
-        </div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;overflow:hidden">
-        <div style="height:4px;background:#4A3A8C"></div>
-        <div style="padding:20px">
-          <span class="v-tag v-tag-p" style="margin-bottom:10px;display:inline-block">🧭 Impact Systems</span>
-          <div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:6px">Uddomita</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600;margin-bottom:10px">🏆 BRAC Young Changemaker Award 2024 · 1 of 5 from 315</div>
-          <div style="font-size:12px;color:#666;line-height:1.6;margin-bottom:12px"><strong>Problem:</strong> Women lack economic independence.<br><strong>Solution:</strong> Block-printing skill development & artisan clothing.<br><strong>Result:</strong> National award, media coverage, women employed.</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600">View full case study →</div>
-        </div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;overflow:hidden">
-        <div style="height:4px;background:#0A2540"></div>
-        <div style="padding:20px">
-          <span class="v-tag v-tag-p" style="margin-bottom:10px;display:inline-block">🧭 Impact Systems</span>
-          <div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:6px">VBD Mymensingh Division</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600;margin-bottom:10px">🏆 Emerging Leader 2026 · 2,000+ Volunteers · 4 Districts</div>
-          <div style="font-size:12px;color:#666;line-height:1.6;margin-bottom:12px"><strong>Problem:</strong> Youth leadership lacks structure and scale.<br><strong>Solution:</strong> Systematic network across 35 upazilas.<br><strong>Result:</strong> 125+ projects, 1,350+ trained, elected unanimously.</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600">View full case study →</div>
-        </div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;overflow:hidden">
-        <div style="height:4px;background:#C05A1A"></div>
-        <div style="padding:20px">
-          <span class="v-tag v-tag-o" style="margin-bottom:10px;display:inline-block">⚙️ Business Architecture</span>
-          <div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:6px">Pro Pact</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600;margin-bottom:10px">🏆 Top 16 Startup · World Bank Accelerator · 1.5M BDT Revenue</div>
-          <div style="font-size:12px;color:#666;line-height:1.6;margin-bottom:12px"><strong>Problem:</strong> Student and household essentials lack quality access.<br><strong>Solution:</strong> B2B wholesale + e-commerce built from zero.<br><strong>Result:</strong> 1.2–1.5M BDT annual revenue. Solo-operated.</div>
-          <div style="font-size:12px;color:#0D7A5F;font-weight:600">View full case study →</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="footer"><div class="footer-bottom"><div class="footer-copy">© 2026 Tanvir Ahamed</div><div class="footer-brand">Powered by ProPact Studio</div></div></div>
-</div>
-</div>
-
-<div id="studio" class="page-section">
-<div class="site">
-  <nav class="nav"><div class="nav-logo">TANVIR AHAMED</div><div class="nav-links"><a>About</a><a>Impact</a><a style="color:#C05A1A;font-weight:700">ProPact Studio</a><a class="nav-cta">Work With Me →</a></div></nav>
-  <div style="background:#1A0E04;padding:56px 32px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:#C05A1A;text-transform:uppercase;margin-bottom:14px">ProPact Studio</div>
-    <div style="font-size:28px;font-weight:700;color:#fff;max-width:540px;line-height:1.35;margin-bottom:12px">You've built expertise. Let's make it visible.</div>
-    <div style="font-size:14px;color:rgba(255,255,255,.55);max-width:480px;line-height:1.65;margin-bottom:28px">AI-powered personal branding and digital growth for professionals who have real expertise but limited visibility online.</div>
-    <button style="background:#C05A1A;color:#fff;padding:12px 28px;border-radius:7px;border:none;font-size:14px;font-weight:600;cursor:pointer;margin-right:12px">Book a Discovery Call</button>
-    <button style="background:transparent;color:rgba(255,255,255,.65);padding:12px 28px;border-radius:7px;border:1px solid rgba(255,255,255,.2);font-size:14px;cursor:pointer">See Our Services</button>
-  </div>
-  <div class="section">
-    <div class="section-label label-o">Who we help</div>
-    <div class="section-heading">Real expertise. Zero visibility. We fix that.</div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px">
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">Doctors</span>
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">Educators</span>
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">Consultants</span>
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">NGO Leaders</span>
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">Founders</span>
-      <span style="padding:6px 14px;background:#FDF1E8;border:0.5px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">Trainers</span>
-    </div>
-    <div class="studio-stages" style="grid-template-columns:repeat(3,1fr)">
-      <div class="stage" style="border-top:3px solid #C05A1A">
-        <div class="stage-num">Stage 1</div>
-        <div class="stage-title">Digital Readiness</div>
-        <div class="stage-desc">Brand identity · website · content strategy · lead generation systems</div>
-      </div>
-      <div class="stage" style="border-top:3px solid #C05A1A">
-        <div class="stage-num">Stage 2</div>
-        <div class="stage-title">Brand OS</div>
-        <div class="stage-desc">AI content creation · scheduling · WhatsApp automation · audience engagement</div>
-      </div>
-      <div class="stage" style="border-top:3px solid #C05A1A">
-        <div class="stage-num">Stage 3</div>
-        <div class="stage-title">Authority Growth</div>
-        <div class="stage-desc">Thought leadership campaigns · video content · expert positioning · speaking</div>
-      </div>
-    </div>
-  </div>
-  <div style="background:#FDF1E8;padding:32px;border-left:4px solid #C05A1A;margin:0 0 0 0">
-    <div style="font-size:13px;font-weight:700;color:#C05A1A;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">Why Tanvir</div>
-    <div style="font-size:16px;color:#0A2540;line-height:1.7;max-width:600px">"I didn't learn personal branding in a classroom. I built my own authority from scratch — from rural Bangladesh to 3 national award wins to a 2,000-person network. ProPact Studio is the system I wish I had when I started."</div>
-  </div>
-  <div style="padding:40px 32px;text-align:center">
-    <button style="background:#C05A1A;color:#fff;padding:13px 32px;border-radius:7px;border:none;font-size:15px;font-weight:700;cursor:pointer">Book a Discovery Call →</button>
-    <div style="font-size:13px;color:#888;margin-top:12px">or email tanvirahmedjooy@gmail.com</div>
-  </div>
-  <div class="footer"><div class="footer-bottom"><div class="footer-copy">© 2026 ProPact Studio</div><div class="footer-brand">Built by Tanvir Ahamed</div></div></div>
-</div>
-</div>
-
-<div id="awards" class="page-section">
-<div class="site">
-  <nav class="nav"><div class="nav-logo">TANVIR AHAMED</div><div class="nav-links"><a>About</a><a>Impact</a><a>ProPact Studio</a><a class="nav-cta">Work With Me →</a></div></nav>
-  <div style="background:#0A2540;padding:56px 32px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:14px">Awards & Recognition</div>
-    <div style="font-size:28px;font-weight:700;color:#fff;max-width:480px;line-height:1.35">Recognized across all 3 forces.</div>
-  </div>
-  <div class="section">
-    <div style="display:grid;gap:12px">
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start">
-        <div><div style="font-size:11px;font-weight:700;color:#4A3A8C;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">🧭 Impact Systems</div><div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:4px">Emerging Leader Award 2026</div><div style="font-size:13px;color:#666">Volunteer for Bangladesh × JAAGO Foundation · Voted by leaders from all 8 divisions, 64 districts, 495 upazilas of Bangladesh.</div></div>
-        <div style="text-align:center;background:#EEEDFB;border-radius:8px;padding:12px 16px;min-width:60px"><div style="font-size:18px;font-weight:700;color:#4A3A8C">2026</div></div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start">
-        <div><div style="font-size:11px;font-weight:700;color:#C05A1A;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">🔀 All 3 Forces</div><div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:4px">National Winner — BLUE Business Idea Competition</div><div style="font-size:13px;color:#666">WaterAid Bangladesh × Swisscontact Bangladesh (GO4IMPact) · 800,000 BDT grant · Selected from 315 national teams.</div></div>
-        <div style="text-align:center;background:#FDF1E8;border-radius:8px;padding:12px 16px;min-width:60px"><div style="font-size:18px;font-weight:700;color:#C05A1A">2025</div></div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start">
-        <div><div style="font-size:11px;font-weight:700;color:#4A3A8C;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">🧭 Impact Systems</div><div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:4px">Amra Notun Young Changemaker Award 2024</div><div style="font-size:13px;color:#666">BRAC Youth Platform · 1 of 5 selected nationally from 315 nominees for Uddomita.</div></div>
-        <div style="text-align:center;background:#EEEDFB;border-radius:8px;padding:12px 16px;min-width:60px"><div style="font-size:18px;font-weight:700;color:#4A3A8C">2024</div></div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start">
-        <div><div style="font-size:11px;font-weight:700;color:#0D7A5F;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">📡 Strategic Media + ⚙️ Business</div><div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:4px">360° Best Performer Award</div><div style="font-size:13px;color:#666">Alokito Hridoy Foundation · Company-wide peer and executive evaluation.</div></div>
-        <div style="text-align:center;background:#EBF5F0;border-radius:8px;padding:12px 16px;min-width:60px"><div style="font-size:18px;font-weight:700;color:#0D7A5F">2025</div></div>
-      </div>
-      <div style="background:#fff;border:0.5px solid #E5E5E0;border-radius:10px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start">
-        <div><div style="font-size:11px;font-weight:700;color:#C05A1A;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">⚙️ Business Architecture</div><div style="font-size:16px;font-weight:700;color:#0A2540;margin-bottom:4px">Top 16 Startup — Accelerating Bangladesh</div><div style="font-size:13px;color:#666">World Bank, BHTPA, ICT Division, DEIED · Graduated full 2026 cohort.</div></div>
-        <div style="text-align:center;background:#FDF1E8;border-radius:8px;padding:12px 16px;min-width:60px"><div style="font-size:18px;font-weight:700;color:#C05A1A">2026</div></div>
-      </div>
-    </div>
-  </div>
-  <div class="footer"><div class="footer-bottom"><div class="footer-copy">© 2026 Tanvir Ahamed</div><div class="footer-brand">Powered by ProPact Studio</div></div></div>
-</div>
-</div>
-
-<div id="contact" class="page-section">
-<div class="site">
-  <nav class="nav"><div class="nav-logo">TANVIR AHAMED</div><div class="nav-links"><a>About</a><a>Impact</a><a>ProPact Studio</a><a class="nav-cta">Work With Me →</a></div></nav>
-  <div style="background:#0A2540;padding:56px 32px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:14px">Work With Me</div>
-    <div style="font-size:28px;font-weight:700;color:#fff;line-height:1.35">Let's build something.</div>
-  </div>
-  <div class="section">
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px">
-      <div style="background:#EEEDFB;border-radius:10px;padding:22px;border-top:4px solid #4A3A8C">
-        <div style="font-size:22px;margin-bottom:10px">🧭</div>
-        <div style="font-size:14px;font-weight:700;color:#4A3A8C;margin-bottom:8px">Impact & Advisory</div>
-        <div style="font-size:12px;color:#555;line-height:1.6;margin-bottom:14px">Impact consulting · fellowship advisory · community strategy · development partnerships</div>
-        <button style="background:#4A3A8C;color:#fff;padding:8px 16px;border-radius:6px;border:none;font-size:12px;font-weight:600;cursor:pointer;width:100%">Send an Email →</button>
-      </div>
-      <div style="background:#EBF5F0;border-radius:10px;padding:22px;border-top:4px solid #0D7A5F">
-        <div style="font-size:22px;margin-bottom:10px">📡</div>
-        <div style="font-size:14px;font-weight:700;color:#0D7A5F;margin-bottom:8px">Media & Speaking</div>
-        <div style="font-size:12px;color:#555;line-height:1.6;margin-bottom:14px">Keynote speaking · media interviews · journalism · content collaborations</div>
-        <button style="background:#0D7A5F;color:#fff;padding:8px 16px;border-radius:6px;border:none;font-size:12px;font-weight:600;cursor:pointer;width:100%">Book a Speaking Slot →</button>
-      </div>
-      <div style="background:#FDF1E8;border-radius:10px;padding:22px;border-top:4px solid #C05A1A">
-        <div style="font-size:22px;margin-bottom:10px">⚙️</div>
-        <div style="font-size:14px;font-weight:700;color:#C05A1A;margin-bottom:8px">ProPact Studio</div>
-        <div style="font-size:12px;color:#555;line-height:1.6;margin-bottom:14px">Personal branding · website · Brand OS · Authority Growth campaigns</div>
-        <button style="background:#C05A1A;color:#fff;padding:8px 16px;border-radius:6px;border:none;font-size:12px;font-weight:600;cursor:pointer;width:100%">Book a Discovery Call →</button>
-      </div>
-    </div>
-    <div style="background:#F5F5F0;border-radius:10px;padding:24px">
-      <div style="font-size:15px;font-weight:700;color:#0A2540;margin-bottom:16px">Direct contact</div>
-      <div style="display:grid;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:36px;height:36px;background:#EBF5F0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">📩</div><div><div style="font-size:13px;font-weight:600;color:#0A2540">tanvirahmedjooy@gmail.com</div><div style="font-size:11px;color:#888">Email — best for detailed requests</div></div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:36px;height:36px;background:#E8F9EE;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">💬</div><div><div style="font-size:13px;font-weight:600;color:#0A2540">+8801987890755</div><div style="font-size:11px;color:#888">WhatsApp — fastest response</div></div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:36px;height:36px;background:#E6F1FB;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">🔗</div><div><div style="font-size:13px;font-weight:600;color:#0A2540">linkedin.com/in/tanvirahamedjooy</div><div style="font-size:11px;color:#888">LinkedIn — for professional networking</div></div></div>
-      </div>
-    </div>
-  </div>
-  <div class="footer"><div class="footer-bottom"><div class="footer-copy">© 2026 Tanvir Ahamed</div><div class="footer-brand">Powered by ProPact Studio</div></div></div>
-</div>
-</div>
-
-<div id="design" class="page-section">
-<div style="padding:24px">
-  <div style="font-size:18px;font-weight:700;color:var(--color-text-primary);margin-bottom:6px">Design System — tanvirahamed.com</div>
-  <div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:24px">Colors, typography, and components that power the brand.</div>
-
-  <div style="font-size:12px;font-weight:700;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">Color palette</div>
-  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:24px">
-    <div><div style="height:56px;background:#0A2540;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Midnight Navy</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#0A2540</div><div style="font-size:10px;color:var(--color-text-tertiary)">Primary brand</div></div>
-    <div><div style="height:56px;background:#0D7A5F;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Forest Teal</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#0D7A5F</div><div style="font-size:10px;color:var(--color-text-tertiary)">📡 Media</div></div>
-    <div><div style="height:56px;background:#4A3A8C;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Deep Purple</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#4A3A8C</div><div style="font-size:10px;color:var(--color-text-tertiary)">🧭 Impact</div></div>
-    <div><div style="height:56px;background:#C05A1A;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Warm Orange</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#C05A1A</div><div style="font-size:10px;color:var(--color-text-tertiary)">⚙️ Business</div></div>
-    <div><div style="height:56px;background:#F5F5F0;border:0.5px solid #E0E0DC;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Off White</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#F5F5F0</div><div style="font-size:10px;color:var(--color-text-tertiary)">Page bg</div></div>
-    <div><div style="height:56px;background:#111111;border-radius:8px;margin-bottom:6px"></div><div style="font-size:11px;font-weight:600;color:var(--color-text-primary)">Near Black</div><div style="font-size:10px;color:var(--color-text-secondary);font-family:monospace">#111111</div><div style="font-size:10px;color:var(--color-text-tertiary)">Body text</div></div>
-  </div>
-
-  <div style="font-size:12px;font-weight:700;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">Typography</div>
-  <div style="background:var(--color-background-secondary);border-radius:10px;padding:20px;margin-bottom:24px">
-    <div style="font-size:32px;font-weight:700;color:var(--color-text-primary);line-height:1.2;margin-bottom:8px">Plus Jakarta Sans</div>
-    <div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:16px">Display & headings — Bold & Semi-bold — 28–72px</div>
-    <div style="font-size:16px;color:var(--color-text-primary);line-height:1.7;margin-bottom:8px;font-family:serif">Inter — Body text — Regular 400 — 16–18px — line-height 1.7</div>
-    <div style="font-size:13px;font-family:monospace;color:var(--color-text-secondary)">JetBrains Mono — credentials, URLs, data — 13px</div>
-  </div>
-
-  <div style="font-size:12px;font-weight:700;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">Components</div>
-  <div style="display:grid;gap:12px">
-    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-      <button style="background:#0A2540;color:#fff;padding:10px 20px;border-radius:7px;border:none;font-size:13px;font-weight:600;cursor:pointer">Primary Button</button>
-      <button style="background:transparent;color:#0A2540;padding:10px 20px;border-radius:7px;border:1.5px solid #0A2540;font-size:13px;font-weight:600;cursor:pointer">Secondary Button</button>
-      <button style="background:#C05A1A;color:#fff;padding:10px 20px;border-radius:7px;border:none;font-size:13px;font-weight:600;cursor:pointer">Studio CTA</button>
-      <button style="background:#25D366;color:#fff;padding:10px 20px;border-radius:7px;border:none;font-size:13px;font-weight:600;cursor:pointer">💬 WhatsApp</button>
-    </div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <span style="padding:5px 12px;background:#EEEDFB;border:1px solid #C4BEF0;border-radius:20px;font-size:12px;font-weight:600;color:#4A3A8C">🧭 Impact Systems</span>
-      <span style="padding:5px 12px;background:#EBF5F0;border:1px solid #9FD9C5;border-radius:20px;font-size:12px;font-weight:600;color:#0D7A5F">📡 Strategic Media</span>
-      <span style="padding:5px 12px;background:#FDF1E8;border:1px solid #EAB98A;border-radius:20px;font-size:12px;font-weight:600;color:#C05A1A">⚙️ Business Architecture</span>
-    </div>
-  </div>
-</div>
-</div>
+<style>
+.end{margin-top:var(--gap);background:var(--g);color:#fff;padding:clamp(52px,6vw,96px) var(--pad) 22px}.end :focus-visible{outline-color:#fff}.end>p{font-size:22px}.num{display:inline-block;font-size:clamp(36px,9.4vw,160px);font-weight:700;letter-spacing:-.045em;line-height:1.1;text-decoration:none;white-space:nowrap;margin:6px 0 20px}.num:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.1em}
+.lk{display:flex;flex-wrap:wrap;gap:0 32px;border-top:1px solid #ffffff55;padding-top:14px}.lk a,.lk span{min-height:44px;display:flex;align-items:center;text-underline-offset:5px}.lk span{margin-left:auto}@media(max-width:700px){.lk span{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<footer class="end"><p data-bn="কথা বলতে চাইলে হোয়াটসঅ্যাপে লিখুন।">Want to talk? Message me on WhatsApp.</p><a class="num" href="https://wa.me/8801987890755">+880 1987 890755</a><div class="lk"><a href="mailto:tanvirahmedjooy@gmail.com">tanvirahmedjooy@gmail.com</a><a href="https://www.linkedin.com/in/tanvirahamedjooy" data-bn="লিংকডইন">LinkedIn</a><a href="https://www.facebook.com/tanvirahamedjooy" data-bn="ফেসবুক">Facebook</a><span data-bn="ঢাকা, বাংলাদেশ">Dhaka, Bangladesh</span></div></footer>
 
 <script>
-function showPage(id,btn){
-  document.querySelectorAll('.page-section').forEach(s=>s.classList.remove('active'));
-  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  btn.classList.add('active');
+{
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const make=(t,txt,bn)=>{const e=document.createElement(t);e.textContent=txt;if(bn!==undefined)e.dataset.bn=bn;return e};
+let lang='en';const L=(en,bn)=>lang==='bn'?bn:en,num=n=>lang==='bn'?String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]):String(n);
+
+/* ---- Content to edit ---- */
+// [name, what I did, when] in English, then in Bangla
+const orgs=[
+['WaterAid','Partner on HopeDrop’s water pilot','','ওয়াটারএইড','হোপড্রপের পানি প্রকল্পের অংশীদার',''],
+['Alokito Hridoy and Alokito Teachers','Projects, marketing and communication, with 200+ schools','2024 to now','আলোকিত হৃদয় ও আলোকিত টিচার্স','প্রকল্প, মার্কেটিং ও যোগাযোগ, ২০০-এর বেশি স্কুলের সঙ্গে','২০২৪ থেকে'],
+['Malala Fund','Keeping girls in school, through Alokito Hridoy','','মালালা ফান্ড','মেয়েদের স্কুলে ধরে রাখার প্রকল্প, আলোকিত হৃদয়ের মাধ্যমে',''],
+['JAAGO Foundation','Youth leadership and civic education','2020 to now','জাগো ফাউন্ডেশন','তরুণ নেতৃত্ব ও নাগরিক শিক্ষা','২০২০ থেকে'],
+['Generation Unlimited','Member of its Young People’s Action Team','2026 to now','জেনারেশন আনলিমিটেড','ইয়াং পিপলস অ্যাকশন টিমের সদস্য','২০২৬ থেকে'],
+['UNICEF and IRI','Youth projects with Volunteer for Bangladesh','','ইউনিসেফ ও আইআরআই','ভলান্টিয়ার ফর বাংলাদেশের সঙ্গে তরুণদের প্রকল্প',''],
+['BRAC','Mentor for youth teams making digital content','2024 to 2025','ব্র্যাক','ডিজিটাল কনটেন্ট তৈরিতে তরুণ দলের মেন্টর','২০২৪–২০২৫'],
+['Amra Notun Network','Video, photography and campaign content','2023 to now','আমরা নতুন নেটওয়ার্ক','ভিডিও, ছবি ও ক্যাম্পেইনের কনটেন্ট','২০২৩ থেকে'],
+['SAJIDA Foundation and Khan Academy','Bringing schools into a pilot','','সাজেদা ফাউন্ডেশন ও খান একাডেমি','পাইলট প্রকল্পে স্কুল যুক্ত করা',''],
+['Innovision Consulting','Field work and school partnerships','2024','ইনোভিশন কনসাল্টিং','মাঠের কাজ ও স্কুলের সঙ্গে অংশীদারত্ব','২০২৪'],
+['Manab Zamin, BDTone24 and Probashir Diganta','Campus correspondent and reporter','2021 to 2024','মানবজমিন, বিডিটোন২৪ ও প্রবাসীর দিগন্ত','ক্যাম্পাস প্রতিনিধি ও রিপোর্টার','২০২১–২০২৪']];
+// [file, English description]
+const trips=[['tent','Tanvir sitting in a blue tent with a small stove'],['palm','Wooden boats on wheels beside a palm tree'],['surf','Tanvir balancing on a surfboard'],['hills','Tanvir with arms open above green hills'],['sea','A figure alone on a grey shore'],['palace','Tanvir in front of a white palace'],['bazaar','A fish seller at dusk beside a cat'],['boats','Boats on a muddy coastal bank'],['rain','A bridge at night in heavy rain']];
+// [language, title, paragraphs, how it ends]. Taken from Facebook posts.
+const posts=[
+['bn','রিজেকশন সবাই খায়। আমিও খাই।',['রাত ১টা বাজে। অনেক লম্বা একটা জার্নি করে ফিরলাম। খুব টায়ার্ড, তাও মনে হলো কথাগুলো আজকে বলেই ফেলি।','ফেসবুকে আমরা সবাই ভালো খবরগুলোই দিই। আমিও দিই। কিন্তু রিগ্রেট ইমেইল আসলে সেটা তো আর কেউ পোস্ট করে না। নিজের উপর যে মাঝে মাঝে ডাউট হয়, সেটাও না।','তাই কারো প্রোফাইল দেখে যদি মনে হয় সবাই এগিয়ে যাচ্ছে, শুধু আপনি আটকে আছেন, বিশ্বাস করেন, ব্যাপারটা এমন না। রিজেকশন সবাই খায়। আমিও খাই।','আপনার লাস্ট রিজেকশন কোনটা ছিল?']],
+['en','I never chased a title. I just kept showing up.',['I joined Volunteer for Bangladesh with one goal: to serve my people.','I never chased a title. I just kept showing up, failing, learning, and showing up again.','Today, I wear this blazer with the VBD logo as a National Board member. For me, it’s not a reward. It’s a responsibility to young people who are ready to solve problems in their own communities.']],
+['bn','যাঁরা আমাদের জুতা কিনে দিয়েছিলেন, তাঁরা এখনো খালি পায়ে হাঁটেন।',['মধ্যবিত্ত পরিবারের প্রায় প্রতিটি সন্তানের গল্প এখান থেকেই শুরু।','মা নিজের পাতের মাছটা তুলে দিয়েছেন। বাবা ছেঁড়া স্যান্ডেলে বছর পার করেছেন, যেন কোচিংয়ের টাকা বাকি না থাকে। বড় ভাই, যে নিজের পড়া ছেড়ে কাজে নেমেছে। বোন নিজের শখগুলো চুপচাপ তুলে রেখেছে, কারণ "ভাইয়ার পড়াটা আগে।"'],1],
+['en','Young people need more than a seat at the table',['Honoured to represent Bangladesh at South Asia Convening: Youth Leadership in Practice, bringing together youth leaders and organisations from Bangladesh, India and Nepal.','One belief I take away from this conversation: young people need more than a seat at the table. They need trust, resources and the opportunity to shape decisions.']],
+['en','AI won’t replace us. It will amplify our potential.',['I actively integrate AI into my everyday work, using AI tools for research, planning, content development and problem-solving.','AI is an assistant, not a replacement. The real opportunity is to learn, adapt, and help others grow.']],
+['bn','চাকরি খুঁজছেন, কিন্তু কোন চাকরি চান সেটাই জানেন না?',['অনেক তরুণ আমার কাছে চাকরির জন্য আসেন। কিন্তু লক্ষ্য স্পষ্ট নেই, CV প্রস্তুত নেই, workplace readiness-এও ঘাটতি আছে।','একদিনের workshop দিয়ে এই gap পূরণ হয় না।'],1]];
+const checks=[['It fits on one or two pages','এক বা দুই পৃষ্ঠার মধ্যে আছে'],['My phone number and a professional email are at the top','ফোন নম্বর ও মার্জিত ইমেইল ঠিকানা ওপরে আছে'],['The first lines say which job I want and why I fit','প্রথম কয়েক লাইনে লেখা আছে কোন কাজ চাই, কেন মানানসই'],['Each experience shows what I did, not only my title','প্রতিটি অভিজ্ঞতায় শুধু পদ নয়, কী করেছি তা আছে'],['At least two lines have a real number','অন্তত দুই জায়গায় সত্যিকারের সংখ্যা আছে'],['I changed it for this job, using words from the advert','বিজ্ঞপ্তির শব্দ মিলিয়ে এই চাকরির জন্য বদলেছি'],['Someone else has checked the spelling','অন্য কেউ বানান দেখে দিয়েছেন'],['I can explain every line in an interview','ইন্টারভিউতে প্রতিটি লাইন ব্যাখ্যা করতে পারব']];
+// [question, hint] in English, then in Bangla
+const asks=[
+['Tell me about yourself.','Say what you do now, one thing you did well, and why this job.','নিজের সম্পর্কে বলুন।','এখন কী করেন, ভালো করেছেন এমন একটা কাজ, আর এই চাকরি কেন চান, সেটা বলুন।'],
+['Why do you want this job?','Name one thing about the organisation you could only know by looking it up.','এই চাকরিটা কেন চান?','প্রতিষ্ঠান সম্পর্কে এমন একটা কথা বলুন, যেটা খোঁজ না নিলে জানা যায় না।'],
+['Tell me about a time something went wrong.','Say what happened, what you did, and what you do differently now.','কোনো কাজে ভুল হয়েছিল, এমন একটা ঘটনা বলুন।','কী হয়েছিল, আপনি কী করলেন, আর এখন কী আলাদাভাবে করেন, সেটা বলুন।'],
+['What work are you most proud of?','Use a real number or a result someone else could check.','কোন কাজ নিয়ে আপনি সবচেয়ে গর্বিত?','সত্যিকারের একটা সংখ্যা বা ফলাফল বলুন, যা অন্য কেউ যাচাই করতে পারেন।'],
+['What would you do in your first month here?','Start with listening and learning. Then name one small thing you would finish.','প্রথম মাসে এখানে কী করবেন?','আগে শোনা ও বোঝার কথা বলুন, তারপর শেষ করবেন এমন একটা ছোট কাজের কথা।'],
+['Do you have any questions for us?','Ask what a good first three months would look like.','আমাদের কাছে আপনার কোনো প্রশ্ন আছে?','জিজ্ঞেস করুন, প্রথম তিন মাসে কী হলে তাঁরা কাজটাকে ভালো বলবেন।']];
+
+/* ---- Build repeated parts ---- */
+for(const o of orgs){const li=make('li','');['b','span','i'].forEach((t,k)=>li.append(make(t,o[k],o[k+3])));$('orgs').append(li)}
+const size={tent:[1400,1050],palm:[1800,1012],surf:[1000,1496],hills:[1400,1450],sea:[1080,810],palace:[1100,1467],bazaar:[1300,1099],boats:[1280,960],rain:[1000,1333]};
+for(const [f,a] of trips){const g=make('figure',''),i=new Image();i.src=f+'.webp';i.alt=a;[i.width,i.height]=size[f];i.loading='lazy';g.append(i);$('gl').append(g)}
+const post=p=>{const d=make('details',''),s=make('summary',''),h=make('h3',p[1]),b=make('div','');h.lang=b.lang=p[0];b.className='bd';s.append(h,make('span','Read','পড়ুন'));for(const x of p[2])b.append(make('p',x));if(p[3]){const a=make('a','Read the rest on Facebook','বাকিটা ফেসবুকে পড়ুন');a.className='go';a.href='https://www.facebook.com/tanvirahamedjooy';b.append(a)}d.append(s,b);return d};
+$('latest').append(...posts.slice(0,3).map(post));$('posts').append(...posts.map(post));
+checks.forEach((c,i)=>{const l=make('label',''),b=document.createElement('input');b.type='checkbox';b.id='cv-'+i;l.append(b,make('span',c[0],c[1]));$('cv').append(l)});
+
+/* ---- Slideshow ---- */
+const figs=all('#show figure'),tabs=all('#tabs button'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let at=0,play=!still,over=false;
+const slide=n=>{at=(n+figs.length)%figs.length;figs.forEach((f,i)=>f.classList.toggle('on',i===at));tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===at))};
+const hold=()=>$('hold').textContent=play?L('Pause','থামান'):L('Play','চালান');
+tabs.forEach((t,i)=>t.onclick=()=>{slide(i);play=false;hold()});$('hold').onclick=()=>{play=!play;hold();if(play)slide(at+1)};
+$('show').onpointerenter=e=>over=e.pointerType==='mouse';$('show').onpointerleave=()=>over=false;
+$('show').addEventListener('touchstart',e=>$('show')._x=e.touches[0].clientX,{passive:true});$('show').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-$('show')._x;if(Math.abs(d)>45){slide(at+(d<0?1:-1));play=false;hold()}},{passive:true});
+slide(0);setInterval(()=>{if(play&&!over&&!document.hidden&&!$('show').contains(document.activeElement)&&!$('show').closest('[data-view]').hidden)slide(at+1)},5500);
+
+/* ---- Travel gallery ---- */
+const move=d=>{const g=$('gl'),x=g.scrollLeft,k=[...g.children],p=parseFloat(getComputedStyle(g).paddingLeft),s=k.map(c=>c.offsetLeft-k[0].offsetLeft);g.scrollTo({left:d>0?(s.find(v=>v>x+8)??x):([...s].reverse().find(v=>v<x-8)??0),behavior:still?'auto':'smooth'})};
+$('gx').onclick=()=>move(1);$('gp').onclick=()=>move(-1);$('gl').onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();move(d)}};
+
+/* ---- Tools ---- */
+const boxes=all('#cv input'),saved=new Set((get('cv')||'').split(',').filter(Boolean));boxes.forEach((b,i)=>b.checked=saved.has(String(i)));
+const score=()=>{const n=boxes.filter(b=>b.checked).length,x=boxes.findIndex(b=>!b.checked);$('cvo').textContent=x<0?L('8 of 8. You are ready to send it.','৮টির মধ্যে ৮টি। এবার আবেদন করুন।'):L(`${n} of 8. Look at this next: ${checks[x][0]}.`,`৮টির মধ্যে ${num(n)}টি। এরপর দেখুন: ${checks[x][1]}।`)};
+$('cv').onchange=()=>{put('cv',boxes.flatMap((b,i)=>b.checked?[i]:[]).join(','));score()};
+const say=()=>{const v=[0,1,2,3].map(i=>$('p'+i).value.trim()),e=L(['Farmers in our village','sell vegetables before they spoil','the nearest market is two hours away','they throw away part of every harvest'],['আমাদের গ্রামের কৃষকেরা','সবজি নষ্ট হওয়ার আগে বিক্রি করতে','কাছের বাজার দুই ঘণ্টার পথ','প্রতি মৌসুমে ফসলের একটা অংশ ফেলে দিতে হয়']),t=v.some(Boolean)?v.map(x=>x||'…'):e;
+$('pout').textContent=(v.some(Boolean)?'':L('Example: ','উদাহরণ: '))+L(`${t[0]} want to ${t[1].replace(/^to /i,'')}. But ${t[2]}. Because of this, ${t[3]}.`,`${t[0]} ${t[1]} চান। কিন্তু ${t[2]}। এ কারণে ${t[3]}।`).replace(/…[.।]/g,'…')};
+for(const i of [0,1,2,3])$('p'+i).oninput=say;
+$('copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText($('pout').textContent)}catch{ok=false}$('cps').textContent=ok?L('Copied','কপি হয়েছে'):L('Select the text to copy it','লেখাটা সিলেক্ট করে কপি করুন')};
+let qi=0,left=0,tick=0;const paint=()=>{const q=asks[qi];$('q').textContent=L(q[0],q[2]);$('qh').textContent=L(q[1],q[3]);$('ts').textContent=tick?L('Stop','থামুন'):L('Start 90 seconds','৯০ সেকেন্ড শুরু');$('tl').textContent=tick?L(`${left} seconds left`,`${num(left)} সেকেন্ড বাকি`):'';$('tb').style.width=tick?(90-left)/.9+'%':'0'};
+const stop=()=>{clearInterval(tick);tick=0;paint()};$('ts').onclick=()=>{if(tick)return stop();left=90;tick=setInterval(()=>{if(--left<=0){stop();$('tl').textContent=L('Time is up. Did you answer the question?','সময় শেষ। প্রশ্নটার উত্তর দিয়েছেন তো?')}else paint()},1000);paint()};$('qn').onclick=()=>{qi=(qi+1)%asks.length;stop()};
+
+/* ---- WhatsApp message ---- */
+const wants=[['a workshop for my team','আমার টিমের জন্য একটি কর্মশালা'],['a video or communication project','ভিডিও বা কমিউনিকেশনের একটি কাজ'],['inviting you as a speaker or panellist','আপনাকে বক্তা বা প্যানেলিস্ট হিসেবে আমন্ত্রণ'],['the job readiness programme','চাকরির প্রস্তুতির প্রোগ্রাম']];
+const wa=()=>{const w=Math.max(0,[0,1,2,3].findIndex(i=>$('w'+i).checked)),a=$('who').value.trim(),b=$('when').value.trim(),c=$('more').value.trim();
+$('send').href='https://wa.me/8801987890755?text='+encodeURIComponent([L(`Hello Tanvir, I am writing about ${wants[w][0]}.`,`তানভীর, ${wants[w][1]} নিয়ে লিখছি।`),a&&L('I am ','আমি ')+a,b&&L('When: ','সময়: ')+b,c].filter(Boolean).join('\n'))};
+$('ask').oninput=wa;$('ask').onsubmit=e=>e.preventDefault();$('send').onpointerdown=$('send').onfocus=wa;all('[data-w]').forEach(a=>a.addEventListener('click',()=>{$('w'+a.dataset.w).checked=true;wa()}));
+
+/* ---- Language: every English text keeps its Bangla in data-bn ---- */
+const items=all('[data-bn]').map(el=>({el,en:el.textContent,bn:el.dataset.bn}));
+const setLang=l=>{lang=l;document.documentElement.lang=l;for(const i of items)i.el.textContent=i[l];$('lang').textContent=l==='bn'?'English':'বাংলা';$('lang').lang=l==='bn'?'en':'bn';hold();score();say();paint();wa();title()};
+$('lang').onclick=()=>{setLang(lang==='bn'?'en':'bn');put('lang',lang)};
+
+new IntersectionObserver(e=>$('bar').classList.toggle('big',e[0].isIntersecting),{rootMargin:'-60px 0px 0px'}).observe(document.querySelector('.nm'));
+
+/* ---- Pages: #about, #work-hopedrop and so on ---- */
+const views=all('[data-view]');let now='';
+const title=()=>{const a=document.querySelector(`#nav a[href="#${now}"]`);document.title=(a?a.textContent+', ':'')+L('Tanvir Ahamed','তানভীর আহমেদ')};
+const menu=o=>{$('bar').classList.toggle('open',o);$('burger').setAttribute('aria-expanded',o)};$('burger').onclick=()=>menu(!$('bar').classList.contains('open'));
+const route=first=>{const h=location.hash.slice(1),v=views.some(x=>x.dataset.view===h.split('-')[0])?h.split('-')[0]:'home',fresh=v!==now;now=v;
+views.forEach(x=>x.hidden=x.dataset.view!==v);all('#nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));menu(false);title();
+const t=h&&document.querySelector(`[data-at="${CSS.escape(h)}"]`);if(t)t.scrollIntoView();else if(!first){scrollTo(0,0);if(fresh)document.querySelector(`[data-view=${v}] h1`).focus({preventScroll:true})}};
+addEventListener('hashchange',()=>route());
+// A second click on the same link should still move the page.
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)route()});
+route(true);setLang(get('lang')==='bn'?'bn':'en');
+self.addEventListener('load',()=>{say();wa()});
 }
 </script>
+</body>
+</html>
