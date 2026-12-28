@@ -31,6 +31,10 @@ li.q{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-
 .new h3::after{content:"New";font-size:14px;background:var(--g);color:#fff;padding:3px 8px 1px;margin-left:10px;vertical-align:2px;display:inline-block}
 .none{color:var(--mute);padding:18px 0;border-top:1px solid var(--line)}
 @media(max-width:760px){.three{grid-template-columns:1fr}li.q{grid-template-columns:1fr}.nums{gap:14px 36px}}
+.bk{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px}.bk h3{font-size:20px;margin:0}.bk .m{color:var(--mute)}.bk p{white-space:pre-wrap;overflow-wrap:anywhere;max-width:44em}.bk .st{display:flex;flex-wrap:wrap;gap:6px;align-self:start}
+.hrs li{display:grid;grid-template-columns:150px 130px 16px 130px minmax(0,1fr);gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}.hrs label{display:flex;gap:10px;align-items:center;min-height:44px}.hrs input[type=checkbox]{width:22px;height:22px;accent-color:var(--g)}.hrs input[type=time]{min-height:44px;padding:6px 10px}.hrs .off input[type=time]{opacity:.4}
+.box{background:var(--soft);padding:22px 24px;margin-top:34px}.box ol{margin:12px 0 16px;padding-left:22px}.box li{padding:4px 0}.box textarea{font:13px/1.45 ui-monospace,monospace;height:150px;margin-top:12px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;margin-top:20px;color:var(--g);text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.bk{grid-template-columns:1fr}.hrs li{grid-template-columns:1fr 14px 1fr}.hrs label{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -39,6 +43,9 @@ li.q{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-
 <header class="wrap"><h1>Tanvir Ahamed, admin</h1><button id="re">Refresh</button><a class="b" href="/" target="_blank" rel="noopener">Open website</a><button id="out">Sign out</button></header>
 <main class="wrap"><p class="err" id="pe" role="alert" style="padding-top:14px"></p>
 <section><h2>Messages</h2><div class="row" id="fl" role="group" aria-label="Show messages"></div><ul id="qs"></ul></section>
+<section><h2>Calls</h2><p id="cs" style="margin-bottom:14px"></p><ul id="bl"></ul>
+<details><summary>Hours people can book</summary><p>Dhaka time. Each call is 30 minutes. Changes save by themselves.</p><ul class="hrs" id="hr"></ul><p id="hm" role="status" style="font-weight:600;min-height:1.6em"></p></details>
+<details id="gd"><summary>Connect Google Calendar and Gmail</summary><div class="box"><p>Once connected, times when you are busy in Google Calendar disappear from the website, a confirmed call goes into your calendar with an invitation to the guest, and you get an email for every new call or message.</p><ol><li>Press “Make my script”, then “Copy”.</li><li>Open <a href="https://script.google.com/create" target="_blank" rel="noopener">script.google.com</a> with the Gmail account you want to use. Delete what is there and paste.</li><li>For a Google Meet link in each invitation: press + beside Services, choose Google Calendar API, press Add. You can skip this.</li><li>Press Save. Choose “setup” in the list at the top and press Run. Google asks for permission; allow it.</li><li>Come back here and press Refresh. It should say “Connected”.</li></ol><button class="go" id="mk">Make my script</button> <button id="cp" hidden>Copy</button><textarea id="sc" readonly hidden aria-label="Script to copy"></textarea><p style="margin-top:12px">The script holds a private key to your bookings. Do not send it to anyone. Making a new one switches the old one off.</p></div></details></section>
 <section><h2>Visitors</h2><div class="row" id="rg" role="group" aria-label="Period"></div><div class="nums"><p><b id="vi">0</b><span>visits</span></p><p><b id="pv">0</b><span>pages opened</span></p></div>
 <h3>Visits per day</h3><div class="chart" id="ch" role="img"></div><div class="ax"><span id="a0"></span><span id="a1"></span></div>
 <div class="three"><div><h3>Pages opened</h3><ul id="pg"></ul></div><div><h3>Where visits came from</h3><ul id="so"></ul></div><div><h3>Device</h3><ul id="de"></ul></div></div></section>
@@ -55,7 +62,7 @@ const r=await fetch(`${U}/rest/v1/${path}`,{...o,headers:{apikey:K,Authorization
 const show=on=>{$('login').hidden=on;$('panel').hidden=!on};
 const leave=m=>{keep(null);show(false);$('le').textContent=m||''};
 const fail=e=>{if(e.status===400||e.status===401||e.status===403)leave('Please sign in again.');else $('pe').textContent='Could not load. Check your internet and press Refresh. ('+e.message+')'};
-const kinds={workshop:'Workshop',video:'Video or communication',speaker:'Speaker or panellist',job:'Job readiness',community:'Join the community'},pages={home:'Home',about:'About',work:'Work',services:'Services',writing:'Writing',tools:'Tools',community:'Community'};
+const kinds={workshop:'Workshop',video:'Content or video',digital:'Website or automation',other:'Something else',speaker:'Speaker or panellist',job:'Job readiness',community:'Join the community'},pages={home:'Home',about:'About',work:'Work',services:'Services',writing:'Writing (old)',blog:'Blog',tools:'Tools',community:'Community',contact:'Book a call'};
 let list=[],filter='all',days=30;
 const pick=(box,opts,cur,on)=>{box.replaceChildren(...opts.map(([v,t])=>{const b=mk('button','',t);b.type='button';b.setAttribute('aria-pressed',v===cur);b.onclick=()=>on(v);return b}))};
 const reply=q=>{const c=q.contact,hi=`${q.lang==='bn'?'আসসালামু আলাইকুম':'Hello'} ${q.name}, `;if(c.includes('@'))return['mailto:'+encodeURIComponent(c.trim())+'?subject='+encodeURIComponent('Your message to Tanvir Ahamed'),'Reply by email'];
@@ -78,7 +85,79 @@ try{localStorage.setItem('owner','1')}catch{}
 $('vi').textContent=s.visits;$('pv').textContent=s.views;const top=Math.max(1,...s.days.map(d=>d.visits)),f=d=>new Date(d+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
 $('ch').replaceChildren(...s.days.map(d=>{const i=mk('i');i.style.setProperty('--h',d.visits/top*100+'%');i.dataset.t=`${f(d.day)}: ${d.visits} visits, ${d.views} pages`;return i}));$('ch').setAttribute('aria-label',`Visits per day, ${s.visits} in ${days} days, ${top} on the busiest day`);
 $('a0').textContent=f(s.days[0].day);$('a1').textContent='Today';rows('pg',s.pages,k=>pages[k]);rows('so',s.sources,k=>k==='direct'?'Typed or unknown':k);rows('de',s.devices,k=>k==='mobile'?'Phone':'Computer');return true};
-const load=async()=>{$('pe').textContent='';try{if(!await stats())return;list=await call('inquiries?select=*&order=created_at.desc&limit=500');draw();show(true)}catch(e){show(!!S);fail(e)}};
+const when=s=>new Date(s).toLocaleString('en-GB',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',hour12:true,timeZone:'Asia/Dhaka'}),stamp=d=>new Date(d).toISOString().replace(/[-:]|\.\d+/g,'');
+let bs=[],linked=false;
+const invite=b=>'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'Call: '+b.name+' and Tanvir Ahamed',dates:stamp(b.starts_at)+'/'+stamp(+new Date(b.starts_at)+18e5),details:b.topic,add:b.email});
+const set=async(b,st)=>{try{await call('bookings?id=eq.'+b.id,{method:'PATCH',body:JSON.stringify({status:st})});b.status=st;$('pe').textContent='';drawCalls()}catch(e){fail(e)}};
+const drawCalls=()=>{const now=Date.now(),L=bs.filter(b=>b.status!=='cancelled'&&+new Date(b.starts_at)>now-36e5);$('bl').replaceChildren(...L.map(b=>{const li=mk('li','bk'),a=mk('div'),st=mk('div','st');
+a.append(mk('h3','',when(b.starts_at)),mk('p','m',b.status==='pending'?'Waiting for your answer':b.event_id?'Confirmed, in your calendar':linked?'Confirmed, going into your calendar within 5 minutes':'Confirmed'),mk('p','',`${b.name}, ${b.email}${b.phone?', '+b.phone:''}`),mk('p','',b.topic));
+const add=(t,c,f)=>{const x=mk('button',c,t);x.onclick=f;st.append(x)};if(b.status==='pending')add('Confirm','go',()=>set(b,'confirmed'));
+if(b.status==='confirmed'&&!linked){const g=mk('a','b go','Add to Google Calendar');g.href=invite(b);g.target='_blank';g.rel='noopener';st.append(g)}
+const m=mk('a','b','Email');m.href='mailto:'+encodeURIComponent(b.email)+'?subject='+encodeURIComponent('Our call on '+when(b.starts_at));st.append(m);add(b.status==='pending'?'Decline':'Cancel call','del',()=>{if(confirm(`${b.status==='pending'?'Decline':'Cancel'} the call with ${b.name}? The time opens again on the website.`))set(b,'cancelled')});
+li.append(a,st);return li}));if(!L.length)$('bl').append(mk('li','none','No calls booked.'))};
+const calls=async()=>{const[b,h,s]=await Promise.all([call('bookings?select=*&order=starts_at&limit=300'),call('call_hours?select=*&order=weekday'),call('rpc/sync_status',{method:'POST',body:'{}'})]);bs=b;linked=!!s&&Date.now()-new Date(s)<36e5;
+$('cs').textContent=linked?'Google Calendar: Connected.':s?'Google Calendar: not heard from since '+when(s)+'. Open script.google.com and run “setup” again.':'Google Calendar: not connected yet. The steps are below.';drawCalls();
+$('hr').replaceChildren(...h.map(d=>{const n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.weekday],li=mk('li',d.open?'':'off'),l=mk('label'),c=mk('input'),f=mk('input'),t=mk('input');c.type='checkbox';c.checked=d.open;f.type=t.type='time';f.step=t.step=1800;f.value=d.from_time.slice(0,5);t.value=d.to_time.slice(0,5);f.setAttribute('aria-label',n+' from');t.setAttribute('aria-label',n+' to');l.append(c,mk('span','',n));li.append(l,f,mk('span','','to'),t);
+c.onchange=f.onchange=t.onchange=async()=>{if(!f.value||!t.value||t.value<=f.value)return $('hm').textContent=n+': the end must be later than the start.';try{await call('call_hours?weekday=eq.'+d.weekday,{method:'PATCH',body:JSON.stringify({open:c.checked,from_time:f.value,to_time:t.value})});li.className=c.checked?'':'off';$('hm').textContent=n+' saved.'}catch(e){fail(e)}};return li}))};
+const code=k=>`// Tanvir Ahamed website: calendar and email helper. Keep this private.
+const KEY = '${k}';
+const API = '${U}/rest/v1/rpc/calendar_sync', PUB = '${K}', TZ = 'Asia/Dhaka';
+
+function setup() {
+  ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('sync').timeBased().everyMinutes(5).create();
+  sync();
+}
+
+function send_(body) {
+  const r = UrlFetchApp.fetch(API, { method: 'post', contentType: 'application/json', headers: { apikey: PUB }, payload: JSON.stringify(Object.assign({ key: KEY }, body)), muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('Website answered ' + r.getResponseCode() + ': ' + r.getContentText());
+  return JSON.parse(r.getContentText());
+}
+
+function sync() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(1000)) return;
+  const cal = CalendarApp.getDefaultCalendar(), now = new Date(), end = new Date(now.getTime() + 23 * 864e5);
+  const busy = cal.getEvents(now, end)
+    .filter(e => !e.isAllDayEvent() && e.getMyStatus() !== CalendarApp.GuestStatus.NO)
+    .map(e => ({ s: e.getStartTime().toISOString(), e: e.getEndTime().toISOString() }));
+  const work = send_({ busy: busy }), done = { made: [], removed: [], calls: [], messages: [] };
+  const when = s => Utilities.formatDate(new Date(s), TZ, 'EEEE d MMMM, h:mm a') + ' (Dhaka)';
+  try {
+    work.make.forEach(b => {
+      const start = new Date(b.start), stop = new Date(start.getTime() + 18e5), title = 'Call: ' + b.name + ' and Tanvir Ahamed', about = b.topic + (b.phone ? '\\nPhone: ' + b.phone : '');
+      let id;
+      if (typeof Calendar !== 'undefined') {
+        id = Calendar.Events.insert({ summary: title, description: about, start: { dateTime: start.toISOString() }, end: { dateTime: stop.toISOString() }, attendees: [{ email: b.email }], conferenceData: { createRequest: { requestId: 'site-' + b.id, conferenceSolutionKey: { type: 'hangoutsMeet' } } } }, 'primary', { conferenceDataVersion: 1, sendUpdates: 'all' }).id + '@google.com';
+      } else {
+        id = cal.createEvent(title, start, stop, { description: about, guests: b.email, sendInvites: true }).getId();
+      }
+      done.made.push({ id: b.id, event: id });
+    });
+    work.remove.forEach(b => {
+      const e = cal.getEventById(b.event);
+      if (e) e.deleteEvent();
+      done.removed.push(b.id);
+    });
+    const lines = work.calls.map(b => 'CALL REQUEST\\n' + when(b.start) + '\\n' + b.name + ', ' + b.email + (b.phone ? ', ' + b.phone : '') + '\\n' + b.topic)
+      .concat(work.messages.map(m => 'MESSAGE (' + m.kind + ')\\n' + m.name + ', ' + m.contact + (m.timing ? '\\nWhen: ' + m.timing : '') + (m.message ? '\\n' + m.message : '')));
+    if (lines.length) {
+      MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'Your website: ' + lines.length + ' new', lines.join('\\n\\n') + '\\n\\nAnswer in your panel: https://tanvirahamed.com/admin/');
+      done.calls = work.calls.map(b => b.id);
+      done.messages = work.messages.map(m => m.id);
+    }
+  } finally {
+    if (done.made.length || done.removed.length || lines_(done)) send_({ done: done });
+    lock.releaseLock();
+  }
+}
+
+function lines_(d) { return d.calls.length + d.messages.length; }
+`;
+$('mk').onclick=async()=>{if(linked&&!confirm('Your calendar is already connected. A new script switches the old one off. Continue?'))return;try{const k=await call('rpc/new_sync_key',{method:'POST',body:'{}'});$('sc').value=code(k);$('sc').hidden=$('cp').hidden=false}catch(e){fail(e)}};
+$('cp').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText($('sc').value)}catch{$('sc').select();ok=false}$('cp').textContent=ok?'Copied':'Press Ctrl+C'};
+const load=async()=>{$('pe').textContent='';try{if(!await stats())return;list=await call('inquiries?select=*&order=created_at.desc&limit=500');draw();await calls();show(true)}catch(e){show(!!S);fail(e)}};
 $('login').onsubmit=async e=>{e.preventDefault();$('le').textContent='';$('in').disabled=true;try{await token('password',{email:$('em').value.trim(),password:$('pw').value});$('pw').value='';await load()}catch(x){$('le').textContent=x.code==='invalid_credentials'||x.status===400?'The email or password is wrong.':x.message}$('in').disabled=false};
 $('out').onclick=()=>{if(S)fetch(U+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:K,Authorization:'Bearer '+S.a}}).catch(()=>{});leave()};$('re').onclick=load;
 S?load():show(false);
